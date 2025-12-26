@@ -331,7 +331,8 @@ wotd_flora_and_fauna.5 = {
 				}
 				desc = wotd_flora_and_fauna.5.desc
 			}
-			desc = wotd_flora_and_fauna.5.desc.colonized
+			#desc = wotd_flora_and_fauna.5.desc.colonized
+			desc = wotd_flora_and_fauna.5.desc
 		}
 	}
 	hide_portraits = yes
@@ -593,7 +594,6 @@ wotd_flora_and_fauna.12 = {
 						save_scope_as = origin
 					}
 					create_colonial_charter = {
-						source = scope:origin
 						target = prev
 					}
 				}
@@ -930,16 +930,19 @@ wotd_flora_and_fauna.18 = {
 			}
 		}
 
+		increase_peril_effect = {
+			CHANGE = wotd_peril_small_value
+		}
+
 		owner = { 
 			change_explorer = { area = scope:area_of_exploration character = scope:explorer_character }
 		}
 	}
 	option = {
 		name = wotd_flora_and_fauna.18.b
-		# Let the monkeys be, they mean no harm.
 
-		decrease_peril_effect = {
-			CHANGE = wotd_peril_medium_value
+		increase_peril_effect = {
+			CHANGE = wotd_peril_large_value
 		}
 	}
 
@@ -1167,7 +1170,9 @@ wotd_flora_and_fauna.22 = {
 	option = {
 		name = wotd_flora_and_fauna.22.a
 		# We're just here to resupply. We'll embark at sunset.
-		owner = {}
+		decrease_peril_effect = {
+			CHANGE = wotd_peril_small_value
+		}
 	}
 
 	option = {
@@ -1594,13 +1599,16 @@ wotd_flora_and_fauna.28 = {
 
 	option = {
 		name = wotd_flora_and_fauna.28.a
-		# Protect the food stores at all costs!
+		change_exploration_progress = {
+			value = exploration_time
+			multiply = -0.02
+		}
 	}
 
-	option = {
-		name = wotd_flora_and_fauna.28.b
-		# A Horde you say?
-	}
+	# option = {
+	# 	name = wotd_flora_and_fauna.28.b
+	# 	# A Horde you say?
+	# }
 
 	after = { 
 		owner = { set_variable = wotd_discovered_mandrill }
@@ -1638,23 +1646,25 @@ wotd_flora_and_fauna.29 = {
 		if = {
 			limit = {
 				OR = {
-					this = c:CHI_Ming
-					this = c:WLS
-					this = c:CTW
-					this = c:CHE
-					this = c:WUU
-					this = c:CFN
-					this = c:CMO
-					this = c:CXI
-					this = c:CGU
-					this = c:CSO
+					owner = c:CHI_Ming
+					owner = c:WLS
+					owner = c:CTW
+					owner = c:CHE
+					owner = c:WUU
+					owner = c:CFN
+					owner = c:CMO
+					owner = c:CXI
+					owner = c:CGU
+					owner = c:CSO
 				}
 			}
-			add_prestige = 10
-			add_colonial_claim = {
-				province_definition = province_definition:flores_province
-				reason = wotd_flora_and_fauna.29.a.claim.tt
-				category = same_religion
+
+			owner = {
+				add_colonial_claim = {
+					province_definition = location
+					reason = wotd_flora_and_fauna.29.a.claim.tt
+					category = same_religion
+				}
 			}
 		}
 
@@ -1694,26 +1704,11 @@ wotd_flora_and_fauna.30 = {
 
 	immediate = {
 		leader = { save_scope_as = explorer }
+		owner = { save_scope_as = discovery_country }
 	}
 
 	option = {
 		name = wotd_flora_and_fauna.30.a
-		# "Capture one as a curiosity for the royal court"
-		# owner = {
-		# 	add_country_modifier = { modifier = wotd_exotic_menagerie_modifier years = 3 }
-		# }
-		decrease_peril_effect = {
-			CHANGE = wotd_peril_small_value
-		}
-	}
-
-	option = {
-		name = wotd_flora_and_fauna.30.b
-		# "Study their territorial displays"
-		# scope:explorer = {
-		# 	add_trait = trait:scientist_on_sea
-		# 	add_character_modifier = { modifier = wotd_dragon_observer_modifier years = 3 }
-		# }
 		change_exploration_progress = {
 			value = exploration_time
 			multiply = 0.03

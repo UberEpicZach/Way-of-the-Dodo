@@ -103,6 +103,7 @@ decrease_peril_effect = {
 }
 
 increase_peril_effect = {
+    save_scope_as = exploration_scope
     location = {
         set_variable = { name = wotd_peril_delta value = $CHANGE$ }
 
@@ -156,6 +157,17 @@ increase_peril_effect = {
                 if = {
                     limit = { var:wotd_peril_counter < 0 }
                     custom_tooltip = exploration_current_peril_tt_green
+                }
+            }
+        }
+
+        # Check to see if peril has reached maximum
+        if = {
+            limit = { scope:exploration_source ?= { var:wotd_peril_counter >= 10 } }
+            scope:exploration_scope = {
+                owner = {
+                    add_gold = 10
+                    trigger_event_non_silently = wotd_peril_events.1
                 }
             }
         }

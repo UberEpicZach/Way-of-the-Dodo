@@ -1,0 +1,4 @@
+﻿l_english:
+ wotd_peril_events.1.title: "Failed Exploration"
+ wotd_peril_events.1.desc: "After not receiving any reports for many months, it has become clear that your exploration has failed and [explorer.GetName] has been lost along with it.\n\n#Italic "I think that deep down we all knew this was coming. Even now, we still talk about reaching the destination. "Just a few more days," we tell ourselves and we keep going. At first, some men commented on the rationed food, or the multiple disasters. They've stopped talking about it now. We've long lost the trail. "Just a few more days."#!"
+ wotd_peril_events.1.a: "Blast!"

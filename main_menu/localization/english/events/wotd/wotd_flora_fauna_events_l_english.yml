@@ -23,8 +23,7 @@
 
  wotd_flora_and_fauna.3.title: "Man-Sized Salamanders"
  wotd_flora_and_fauna.3.desc: "Giant Salamanders, known to the Japanese as 'Oshanshouo' or 'Giant Pepperfish', inhabit the clear creeks and rivers within our dominion. They are often called the 'Crying Children of the Mountain' for the strange, childlike cries they make at night. When threatened, they release a strong peppery scent that carries even through the water. Revered for their longevity, they bear the marks of age, their bodies covered in deep folds and wrinkles.\n\nIn Japanese folklore, the Kappa, a mischievous yokai spirit, is said to have been inspired by this creature. Yet unlike its mythological namesake, it does not seek to drag the unwary beneath the water, and our children have nothing to fear."
- wotd_flora_and_fauna.3.desc.european: "[SCOPE.sLocation('launch_location').GetName]"
-# "While exploring the islands of [ROOT.GetExploration.GetLocation.GetName], our party came across strange creatures inhabiting the mountain streams. At first mistaken for lizards, they proved to be massive salamanders nearly the length of a man. The locals call them 'Oshanshouo', or 'Giant Pepperfish', and say their cries resemble those of lost children.\n\nWhen disturbed, they emit a strong peppery scent that carries through the water. The villagers revere them, claiming their flesh and organs possess medicinal properties and link them to the Kappa spirits of their myths. Whether superstition or truth, they are a most remarkable find."
+ wotd_flora_and_fauna.3.desc.european: ""Giant Salamanders, known to the local tribes as 'Oshanshouo' or 'Giant Pepperfish', inhabit the clear creeks and rivers of these distant lands. The natives call them the 'Crying Children of the Mountain' for the strange, childlike cries they make at night. When threatened, they release a strong peppery scent that carries even through the water.\n\nOur expedition's naturalist notes their remarkable longevity and the deep folds and wrinkles that mark their ancient bodies. Local folklore speaks of water spirits called Kappa, mischievous beings said to resemble these very creatures, though unlike the tales suggest, these salamanders pose no threat to man.""
 
  wotd_flora_and_fauna.3.a: "Harvest them for their medicinal value."
  wotd_flora_and_fauna.3.b: "Hold a small gathering to celebrate the Salamanders"
@@ -118,6 +117,7 @@
  wotd_flora_and_fauna.18.a: ""Time for a change in management! Who is with me?!""
  DEATH_REASON_crew_mutiny: "[CHARACTER.GetHeSheFormal|U] was killed during a mutiny led by his crew"
  DEATH_REASON_crew_mutiny_killer: "[CHARACTER.GetHeSheFormal|U] fell victim to a mutiny carried out by [SCOPE.sCharacter('killer').GetName] and the rest of the crew."
+ wotd_flora_and_fauna.18.b: "[explorer.GetFirstNameForEditbox]'s command is not to be questioned!"
 
  wotd_flora_and_fauna.19.title: "An Etymological Mistake or Farce"
  wotd_flora_and_fauna.19.desc: "While on the Australian coast, [explorer.GetName] sent the crew to shoot pigeons for the sick on board. When the crew returned, they reported seeing an animal about the size of a greyhound, mouse grey, and quick on its feet. A few days later [explorer.GetFirstNameForEditbox] saw the animals as well, sending our naturalist ashore with four companions for an excursion, documenting in a letter the following: \n\n“After marching many miles, we came across four of the same animals. Two of them chased by the my greyhounds. The animals escaped with long, quick leaps into the thick, tall grass and vanished. They do not move on four legs, they hop on their hind legs like jumping mice. When we asked the locals what these creatures were called, they responded back with only one word..."\n #tooltip_label "Kangaroo" #!."
@@ -145,6 +145,7 @@
  wotd_flora_and_fauna.22.title: "The Last of the Moa"
  wotd_flora_and_fauna.22.desc: "[explorer.GetName] and the crew have arrived on these shores, entering a land once rich in food and game. When the Māori first settled here, they encountered the great bird they called te kura, the red bird. Towering and flightless, these creatures provided meat hunted with spears, snares, and pit traps. They shared the island with the massive Haast eagle, yet coastal communities faced little danger, as the birds were plentiful and wary.\n\nNow, only a handful of Moa survive, hidden in remote valleys. Tribes that still hunt them do so sparingly, and sightings are rare. Some bring trinkets of Moa bone and feather to trade, but most villagers speak of the birds with caution, describing them as fragile and nearly gone.\n\nThe mission was to chart Terra Australis Incognita and study the Magellanic clouds, yet the stories of these red birds have stirred curiosity. Cartographers urge [explorer.GetName] to explore inland, toward the valleys where the last Moa may linger."
  wotd_flora_and_fauna.22.a: "We're just here to resupply. We'll embark at sunset."
+ wotd_flora_and_fauna.22.b: "Giant Birds you say?"
 
  wotd_flora_and_fauna.23.title: "Predator and Prey"
  wotd_flora_and_fauna.23.desc: "The crew presses inland, following narrow tracks described by the villagers. The forest rises in long slopes, broken by clearings where the soil is turned and shrubs bent under the weight of something large.\n\nIn a quiet hollow of the next valley, a Moa feeds, tall and broad-backed, absorbed in the shrubs. Before the cartographers can sketch it, a shadow sweeps across the clearing. A great eagle strikes the Moa, sending feathers into the air. The struggle is violent but controlled.\n\n[explorer.GetName] signals the crew to remain still. The villagers had spoken of this giant bird of prey, but seeing it confirms the danger these inland valleys hold. How the expedition responds will determine whether it is recorded in detail or remembered as a warning."
@@ -191,8 +192,21 @@
  
  wotd_flora_and_fauna.28.title: "Rampant Mandrill Horde"
  wotd_flora_and_fauna.28.desc: "Marching further into the [ROOT.GetExploration.GetLocation.GetName], the sight of thousands of advancing monkeys approaching the outskirts of a small thatch village comes into the view of [explorer.GetName] and [explorer.GetHisHer] crew. \n\nKeeping their distance, the crew observes that the forward lines of these monkeys are attacking a group of local villagers. Hours later, with the horde finally gone, the crew approaches the villagers and surveys the rows of crops ripped up and destroyed in the assault of these so-called #Italic Mandrills'#!. \n\nWith groups of roaming animals this large, and hostile to agricultural development, it will be difficult to do anything against these beasts if we ever think about settling a colony here."
- wotd_flora_and_fauna.28.a: "Option A"
- wotd_flora_and_fauna.28.b: "Option B"
+ wotd_flora_and_fauna.28.a: "Avoid these lands for now "
+ #wotd_flora_and_fauna.28.b: "Option B"
+
+
+ # Event 29: Here be Dragons #komodo_dragon
+ wotd_flora_and_fauna.29.title: "Here Be Dragons"
+ wotd_flora_and_fauna.29.desc: "While exploring the volcanic islands of [ROOT.GetExploration.GetLocation.GetName], [explorer.GetName] and crew have come across reports of large, fearsome lizards said to inhabit the dense forests. These formidable reptiles can grow up to three meters in length, with powerful tails, razor-sharp claws, and serrated teeth that truly live up to their draconic reputation.\n\nThe locals speak of these creatures with deep reverence, sharing ancient tales of 'The Dragon Princess' who bore twin children - one human, one dragon - teaching their people to live in harmony with these mighty beasts. \n\n'Do not kill her, that is your sister,' the elders say, explaining why they never hunt the great lizards. [explorer.GetFirstNameWithNoTooltip] wonders if these creatures might be the very origin of the dragon legends that have captivated sailors' tales for generations."
+ wotd_flora_and_fauna.29.a: "Curious, Most Curious."
+ wotd_flora_and_fauna.29.a.claim.tt: "Here be Dragons"
+ 
+
+ # Event 30: Central Bearded Dragon
+ wotd_flora_and_fauna.30.title: "The Bearded Lizard"
+ wotd_flora_and_fauna.30.desc: "[explorer.GetName] pushing himself further into the arid heartlands of [ROOT.GetExploration.GetLocation.GetName], comes across a peculiar sight: a lizard with a spiky 'beard' that puffs out when threatened. This Central Bearded Dragon, as the locals call it, is a master of camouflage, blending seamlessly with the rocky terrain. \n\nThe crew watches in fascination as the lizard performs a series of head bobs and arm waves, a unique form of communication among its kind. [explorer.GetFirstNameWithNoTooltip] notes that these behaviors might be a way to establish territory or attract mates. \n\nIntrigued by this creature's adaptability and social interactions, [explorer.GetName] considers the potential for further study and documentation."
+ wotd_flora_and_fauna.30.a: "Adaptation at its finest"
 
 
  STATIC_MODIFIER_NAME_wotd_ocelot_companion_modifier: "Ocelot Companion"
