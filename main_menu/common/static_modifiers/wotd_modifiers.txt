@@ -21,7 +21,7 @@ wotd_sea_whale_meat_modifier = {
 		decaying = yes
 	}
 
-	exploration_maintenance_cost = -0.2
+	exploration_maintenance_efficiency = 0.2
 }
 
 wotd_exotic_menagerie_modifier = {
@@ -117,4 +117,171 @@ wotd_parrot_companion_modifier = {
 		category = character
 	}
 	exploration_mission_speed = 0.10
+}
+
+wotd_beluga_crew_panic = {
+	game_data = {
+		category = country
+		decaying = yes
+	}
+	naval_morale_modifier = -0.1
+}
+
+wotd_monarch_toxin_modifier = {
+	game_data = {
+		category = country
+		decaying = yes
+	}
+	spy_network_construction = 0.1
+}
+
+wotd_tiny_vivarium_modifier = {
+	game_data = {
+		category = country
+		decaying = yes
+	}
+	monthly_prestige = 0.05
+	rural_migration_attraction = 0.25
+}
+
+wotd_tuatara_dissent_modifier = {
+	game_data = {
+		category = location
+		decaying = yes
+	}
+	local_monthly_food_modifier = -0.15
+}
+
+wotd_falkland_sheep_dog = {
+	game_data = {
+		category = location
+	}
+	local_wool_output_modifier = 0.25
+	local_monthly_food_modifier = 0.05
+}
+
+wotd_takhi_cavalry_modifier = {
+	game_data = {
+		category = country
+		decaying = yes
+	}
+	army_light_cavalry_power = 0.05
+	army_heavy_cavalry_power = 0.05
+}
+
+wotd_takhi_harmony_modifier = {
+	game_data = {
+		category = country
+		decaying = yes
+	}
+	tolerance_heathen = 1
+}
+
+wotd_auroch_game_reserve = {
+	game_data = {
+		category = location
+	}
+	local_monthly_food_modifier = 0.15
+	tax_income_efficiency = small_tax_income_efficiency_bonus
+}
+
+wotd_solenodon_pest_control = {
+	game_data = {
+		category = country
+		decaying = yes
+	}
+	global_monthly_food_modifier = 0.05
+	monthly_gold_income = 0.5
+}
+
+wotd_tiger_mountain_modifier = {
+	game_data = {
+		category = location
+		decaying = yes
+	}
+	local_monthly_food_modifier = 0.1
+}
+
+wotd_baiji_prosperity_modifier = {
+	game_data = {
+		category = location
+		decaying = yes
+	}
+	local_monthly_food_modifier = 0.2
+	local_prosperity_decay = -0.05
+}
+
+wotd_takahe_harsh_winter = {
+	game_data = {
+		category = location
+		decaying = yes
+	}
+	local_monthly_food_modifier = -0.35
+	tax_income_efficiency = small_tax_income_efficiency_penalty
+}
+
+wotd_dont_tread_on_me = {
+	game_data = {
+		category = country
+		decaying = yes
+	}
+	monthly_prestige = 0.05
+}
+
+wotd_condor_creator_rites = {
+	game_data = {
+		category = country
+		decaying = yes
+	}
+	monthly_prestige = 0.05
+	tolerance_heathen = 1
+}
+
+wotd_condor_destroyer_rites = {
+	game_data = {
+		category = country
+		decaying = yes
+	}
+	army_light_cavalry_power = 0.03
+	monthly_prestige = 0.02
+}
+
+wotd_spix_husbandry_modifier = {
+	game_data = {
+		category = country
+		decaying = yes
+	}
+	monthly_gold_income = 1
+	global_monthly_food_modifier = 0.05
+}
+
+wotd_spix_irrigation_modifier = {
+	game_data = {
+		category = location
+		decaying = yes
+	}
+	local_monthly_food_modifier = 0.25
+	local_wool_output_modifier = 0.1
+}
+
+wotd_southern_whale_oil_modifier = {
+	game_data = {
+		category = country
+		decaying = yes
+	}
+	monthly_gold_income = 1.5
+	exploration_maintenance_efficiency = 0.15
+}
+
+#### DEBUG UNDER HERE ####
+
+ubercheating_modifier = {
+	game_data = {
+		category = country
+	}
+
+	colonial_range_modifier = 1000
+	colonial_range = 9000
+	diplomatic_range = 9000
+	naval_range = 9000
 }

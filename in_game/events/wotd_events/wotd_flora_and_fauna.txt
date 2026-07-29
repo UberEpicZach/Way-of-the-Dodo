@@ -3,6 +3,7 @@
 # Event 1: Shagged by a Kakapo
 wotd_flora_and_fauna.1 = {
 	type = exploration_event
+	outcome = neutral
 	title = wotd_flora_and_fauna.1.title
 	desc = wotd_flora_and_fauna.1.desc
 	hide_portraits = yes
@@ -88,6 +89,7 @@ wotd_flora_and_fauna.1 = {
 # Event 2: Stellar Sea Cow
 wotd_flora_and_fauna.2 = {
 	type = exploration_event
+	outcome = neutral
 	title = wotd_flora_and_fauna.2.title
 	desc = wotd_flora_and_fauna.2.desc
 	hide_portraits = yes
@@ -153,6 +155,7 @@ wotd_flora_and_fauna.2 = {
 # Event 3: Man-Sized Salamanders
 wotd_flora_and_fauna.3 = {
 	type = exploration_event
+	outcome = neutral
 	title = wotd_flora_and_fauna.3.title
 	desc = {
 		first_valid = {
@@ -223,6 +226,7 @@ wotd_flora_and_fauna.3 = {
 # Event 4: A Rising Storm # Dodo Chain
 wotd_flora_and_fauna.4 = {
 	type = exploration_event
+	outcome = neutral
 	title = wotd_flora_and_fauna.4.title
 	desc = wotd_flora_and_fauna.4.desc
 	image = "gfx/interface/illustrations/location/sea/ocean_bigger.dds"
@@ -320,6 +324,7 @@ wotd_flora_and_fauna.4 = {
 # Event 5: An Odd Flightless Bird # Dodo Chain
 wotd_flora_and_fauna.5 = {
 	type = exploration_event
+	outcome = neutral
 	title = wotd_flora_and_fauna.5.title
 	desc = {
 		first_valid = {
@@ -405,6 +410,7 @@ wotd_flora_and_fauna.5 = {
 # Event 6: Hunting for Dodos # Dodo Chain
 wotd_flora_and_fauna.6 = {
 	type = exploration_event
+	outcome = neutral
 	title = wotd_flora_and_fauna.6.title
 	desc = wotd_flora_and_fauna.6.desc
 	hide_portraits = yes
@@ -427,6 +433,7 @@ wotd_flora_and_fauna.6 = {
 # Event 7: End of the Dodo # Dodo Chain
 wotd_flora_and_fauna.7 = {
 	type = exploration_event
+	outcome = neutral
 	title = wotd_flora_and_fauna.7.title
 	desc = wotd_flora_and_fauna.7.desc
 	hide_portraits = yes
@@ -453,6 +460,7 @@ wotd_flora_and_fauna.7 = {
 # Event 8: Dodo and the Unicorn # Dodo Chain
 wotd_flora_and_fauna.8 = {
 	type = exploration_event
+	outcome = neutral
 	title = wotd_flora_and_fauna.8.title
 	desc = wotd_flora_and_fauna.8.desc
 	hide_portraits = yes
@@ -473,6 +481,7 @@ wotd_flora_and_fauna.8 = {
 # Event 9: Horrible Taste # Dodo Chain
 wotd_flora_and_fauna.9 = {
 	type = exploration_event
+	outcome = neutral
 	title = wotd_flora_and_fauna.9.title
 	desc = wotd_flora_and_fauna.9.desc
 	hide_portraits = yes
@@ -505,6 +514,7 @@ wotd_flora_and_fauna.9 = {
 # Event 10: A Quiet End # Dodo Chain
 wotd_flora_and_fauna.10 = { 
 	type = exploration_event
+	outcome = neutral
 	title = wotd_flora_and_fauna.10.title
 	desc = wotd_flora_and_fauna.10.desc
 	hide_portraits = yes
@@ -520,6 +530,7 @@ wotd_flora_and_fauna.10 = {
 # Event 11: The Way of the Dodo #Fires after 100-200 years to all players, if anyone discovered the dodo first  # Dodo Chain
 wotd_flora_and_fauna.11 = {
 	type = country_event
+	outcome = neutral
 	title = wotd_flora_and_fauna.11.title
 	desc = wotd_flora_and_fauna.11.desc
 	hide_portraits = yes
@@ -547,6 +558,7 @@ wotd_flora_and_fauna.11 = {
 # Event 12: Swimming Jackasses
 wotd_flora_and_fauna.12 = {
 	type = exploration_event
+	outcome = neutral
 	title = wotd_flora_and_fauna.12.title
 	desc = wotd_flora_and_fauna.12.desc
 	hide_portraits = yes
@@ -639,6 +651,7 @@ wotd_flora_and_fauna.12 = {
 #Event 13: Cook Lost in the Jungle # Colony Only Event
 wotd_flora_and_fauna.13 = {
 	type = exploration_event
+	outcome = neutral
 	title = wotd_flora_and_fauna.13.title
 	desc = wotd_flora_and_fauna.13.desc
 	hide_portraits = yes
@@ -762,6 +775,7 @@ wotd_flora_and_fauna.13 = {
 # Event 14: Stinkbird Hoatzin
 wotd_flora_and_fauna.14 = {
 	type = exploration_event
+	outcome = neutral
 	title = wotd_flora_and_fauna.14.title
 	desc = wotd_flora_and_fauna.14.desc
 	hide_portraits = yes
@@ -807,6 +821,7 @@ wotd_flora_and_fauna.14 = {
 # # Event 17: A Painter's Passing Fancy?
 wotd_flora_and_fauna.17 = {
 	type = exploration_event
+	outcome = neutral
 	title = wotd_flora_and_fauna.17.title
 	desc = wotd_flora_and_fauna.17.desc
 	hide_portraits = yes
@@ -880,6 +895,7 @@ wotd_flora_and_fauna.17 = {
 # Event 18: Thieving Tamarins
 wotd_flora_and_fauna.18 = {
 	type = exploration_event
+	outcome = neutral
 	title = wotd_flora_and_fauna.18.title
 	desc = wotd_flora_and_fauna.18.desc
 	hide_portraits = yes
@@ -954,6 +970,7 @@ wotd_flora_and_fauna.18 = {
 # Event 19: An Etymological Mistake or Farce?
 wotd_flora_and_fauna.19 = {
 	type = exploration_event
+	outcome = neutral
 	title = wotd_flora_and_fauna.19.title
 	desc = wotd_flora_and_fauna.19.desc
 	hide_portraits = yes
@@ -1005,6 +1022,7 @@ wotd_flora_and_fauna.19 = {
 # "Squawking Echoes" 
 wotd_flora_and_fauna.20 = {
 	type = exploration_event
+	outcome = neutral
 	title = wotd_flora_and_fauna.20.title
 	desc = wotd_flora_and_fauna.20.desc
 	hide_portraits = yes
@@ -1045,6 +1063,7 @@ wotd_flora_and_fauna.20 = {
 # Event 21: Tasmanian Wolf
 wotd_flora_and_fauna.21 = {
 	type = exploration_event
+	outcome = neutral
 	title = wotd_flora_and_fauna.21.title
 	desc = wotd_flora_and_fauna.21.desc
 	hide_portraits = yes
@@ -1056,7 +1075,11 @@ wotd_flora_and_fauna.21 = {
 			is_alive = yes
 		}
 		owner = { NOT = { has_variable = wotd_discovered_thylacine } }
+		
 		location = {
+			province_definition = province_definition:tasmania_province
+		}
+		leader.location = {
 			province_definition = province_definition:tasmania_province
 		}
 		area = { is_area_sea = no }
@@ -1145,6 +1168,7 @@ wotd_flora_and_fauna.21 = {
 # Event 22: Moa and the Maori
 wotd_flora_and_fauna.22 = {
 	type = exploration_event
+	outcome = neutral
 	title = wotd_flora_and_fauna.22.title
 	desc = wotd_flora_and_fauna.22.desc
 	hide_portraits = yes
@@ -1193,6 +1217,7 @@ wotd_flora_and_fauna.22 = {
 # Event 23: Moa and the Haast
 wotd_flora_and_fauna.23 = {
 	type = exploration_event
+	outcome = neutral
 	title = wotd_flora_and_fauna.23.title
 	desc = wotd_flora_and_fauna.23.desc
 	hide_portraits = yes
@@ -1276,6 +1301,7 @@ wotd_flora_and_fauna.23 = {
 # Event 24: The Pygmy Elephants of the Borneo
 wotd_flora_and_fauna.24 = {
 	type = exploration_event
+	outcome = neutral
 	title = wotd_flora_and_fauna.24.title
 	desc = wotd_flora_and_fauna.24.desc
 	hide_portraits = yes
@@ -1361,6 +1387,7 @@ wotd_flora_and_fauna.24 = {
 # Event 25: The Familiar Stranger
 wotd_flora_and_fauna.25 = {
 	type = exploration_event
+	outcome = neutral
 	title = wotd_flora_and_fauna.25.title
 	desc = wotd_flora_and_fauna.25.desc
 	hide_portraits = yes
@@ -1421,6 +1448,7 @@ wotd_flora_and_fauna.25 = {
 # Event 26: Beaver Bollocks
 wotd_flora_and_fauna.26 = {
 	type = exploration_event
+	outcome = neutral
 	title = wotd_flora_and_fauna.26.title
 	desc = wotd_flora_and_fauna.26.desc
 	hide_portraits = yes
@@ -1500,6 +1528,7 @@ wotd_flora_and_fauna.26 = {
 # Event 27: Huohu - Red Panda's Good Luck Charm
 wotd_flora_and_fauna.27 = {
 	type = exploration_event
+	outcome = neutral
 	title = wotd_flora_and_fauna.27.title
 	desc = wotd_flora_and_fauna.27.desc
 	hide_portraits = yes
@@ -1535,9 +1564,6 @@ wotd_flora_and_fauna.27 = {
 		decrease_peril_effect = {
 			CHANGE = wotd_peril_small_value
 		}
-		scope:explorer = {
-			add_character_modifier = { modifier = wotd_red_panda_companion_modifier years = 15 }
-		}
 	}
 
 	option = {
@@ -1558,7 +1584,7 @@ wotd_flora_and_fauna.27 = {
 			}
 		}
 
-		owner = { add_gold = -50}
+		owner = { add_gold = -150}
 
 		decrease_peril_effect = {
 			CHANGE = wotd_peril_large_value
@@ -1573,6 +1599,7 @@ wotd_flora_and_fauna.27 = {
 # Event 28: Rampant Mandrill Horde
 wotd_flora_and_fauna.28 = {
 	type = exploration_event
+	outcome = neutral
 	title = wotd_flora_and_fauna.28.title
 	desc = wotd_flora_and_fauna.28.desc
 	hide_portraits = yes
@@ -1618,6 +1645,7 @@ wotd_flora_and_fauna.28 = {
 # Event 29: Here be Dragons
 wotd_flora_and_fauna.29 = {
 	type = exploration_event
+	outcome = neutral
 	title = wotd_flora_and_fauna.29.title
 	desc = wotd_flora_and_fauna.29.desc
 	hide_portraits = yes
@@ -1630,7 +1658,7 @@ wotd_flora_and_fauna.29 = {
 		}
 		owner = { NOT = { has_variable = wotd_discovered_komodo_dragon } }
 		location = {
-			area = area:lesser_sunda_islands_area
+			area = area:lesser_sunda_area
 		}
 		area = { is_area_sea = no }
 	}
@@ -1638,10 +1666,39 @@ wotd_flora_and_fauna.29 = {
 	immediate = {
 		leader = { save_scope_as = explorer }
 		owner = { save_scope_as = discovery_country }
+
+		location.area = {
+			save_scope_as = area_of_exploration
+		}
 	}
 
 	option = {
-		name = wotd_flora_and_fauna.29.a
+		name = {
+			text = {
+				first_valid = {
+					triggered_desc = {
+						trigger = {
+							OR = {
+								owner = c:CHI_Ming
+								owner = c:WLS
+								owner = c:CTW
+								owner = c:CHE
+								owner = c:WUU
+								owner = c:CFN
+								owner = c:CMO
+								owner = c:CXI
+								owner = c:CGU
+								owner = c:CSO
+							}	
+						}
+						desc = wotd_flora_and_fauna.29.a.dragon_coa
+					}
+					triggered_desc = {
+						desc = wotd_flora_and_fauna.29.a.default
+					}
+				}
+			}
+		}
 
 		if = {
 			limit = {
@@ -1658,18 +1715,26 @@ wotd_flora_and_fauna.29 = {
 					owner = c:CSO
 				}
 			}
-
-			owner = {
-				add_colonial_claim = {
-					province_definition = location
-					reason = wotd_flora_and_fauna.29.a.claim.tt
-					category = same_religion
+			area:lesser_sunda_area = {
+				random_province_in_area = {
+					owner ?= {
+						save_scope_as = target_country
+					}
+					scope:discovery_country = {
+						discover_location = root
+						add_casus_belli = {
+							target = scope:target_country
+							type = casus_belli:cb_conquer_province
+							province = prev
+							years = 117 # Dragon Scales
+						}
+					}
 				}
 			}
 		}
 
 		else = {
-			add_prestige = 5
+			owner = { add_prestige = 5 }
 			change_exploration_progress = {
 				value = exploration_time
 				multiply = 0.05
@@ -1685,6 +1750,7 @@ wotd_flora_and_fauna.29 = {
 # Event 30: Central Bearded Dragon
 wotd_flora_and_fauna.30 = {
 	type = exploration_event
+	outcome = neutral
 	title = wotd_flora_and_fauna.30.title
 	desc = wotd_flora_and_fauna.30.desc
 	hide_portraits = yes
@@ -1719,3 +1785,1522 @@ wotd_flora_and_fauna.30 = {
 		owner = { set_variable = wotd_discovered_central_bearded_dragon }
 	}
 }
+
+# 21. WALRUS [W+]
+# WALRUS_eventPicture.dds
+# flora_and_fauna_events.21
+# Title:
+# Myth of the Raven
+
+# Description:
+# In chess as in life, any decision has to be premeditated.Otherwise, that person is likely to see their fortune evaporate right before their eyes. Chess is much like life. Before the pieces even touch down upon the board much thought is put into their carving. As such, for centuries our artisans have only used the finest walrus ivory for their craft. Thus, it would make sense that like those artisans we too contemplate what stock we use in planning out the future of our nation.
+
+# In the Chukchi version of the widespread myth of the Raven, in which Raven recovers the sun and the moon from an evil spirit by seducing his daughter, the angry father throws the daughter from a high cliff and, as she drops into the water, she turns into a walrus – possibly giving birth to the original walrus. A tragic fate for the girl, but the people were saved.
+
+# Maybe, we too have to make sacrifices to safeguard the future of our proud nation. My mistress proposes that I legitimize my bastard son, and have him replace my daughter as my official heir. 
+# Sadly, there is only one way to achieve such a goal. 
+
+# Actions:
+# A. A high cliff it is! Both of them.
+# B. Preposterous. Lock her up. 
+# NOTES: intestines and gut linings made waterproof parkas. Chukchi version of the widespread myth of the Raven, in which Raven recovers the sun and the moon from an evil spirit by seducing his daughter, the angry father throws the daughter from a high cliff and, as she drops into the water, she turns into a walrus – possibly the original walrus. Event about disinheriting a female heir or divorcing a wife (if ruler is male) The distinctive 12th century Lewis Chessmen from northern Europe are carved from walrus ivory. (And while we’ve known about Walruses for a while, they … etc) 
+
+# Event 31: Myth of the Raven
+wotd_flora_and_fauna.31 = {
+	type = exploration_event
+	outcome = neutral
+	title = wotd_flora_and_fauna.31.title
+	desc = wotd_flora_and_fauna.31.desc
+	hide_portraits = yes
+	image = "gfx/interface/illustrations/event/backgrounds/wotd/walrus.dds"
+
+	trigger = {
+		exploration_progress > 0.05
+		leader ?= {
+			is_alive = yes
+		}
+		owner = { NOT = { has_variable = wotd_discovered_walrus } }
+		location = {
+			OR = {
+				area = area:labrador_sea_area
+				area = area:western_greenland_sea_zones_area
+				area = area:eastern_greenland_sea_area
+				area = area:hudson_bay_sea_zones_area
+			}
+		}
+		area = { is_area_sea = yes }
+		
+		owner = {
+			has_heir = yes
+			has_consort = yes
+			has_ruler_in_country = yes
+			government_type = government_type:monarchy
+			ruler = {
+				any_child = {
+					is_alive = yes
+					is_female = no
+					is_heir = no
+					OR = {
+						father ?= root.consort
+						mother ?= root.consort
+					}
+				}
+			}
+
+			NOR = {
+				heir.father ?= consort
+				heir.mother ?= consort
+			}
+			heir = {
+				is_female = yes
+			}
+			consort = {
+				is_alive = yes
+				num_of_children > 0 
+				any_child = {
+					OR = {
+						father ?= root.ruler
+						mother ?= root.ruler
+					}
+					is_alive = yes
+				}
+			}
+		}
+	}
+
+	immediate = {
+		leader = { save_scope_as = explorer }
+		owner = { save_scope_as = discovery_country }
+
+		owner = {
+			consort ?= {
+				save_scope_as = walrus_consort
+			}
+			ruler = {
+				random_child = {
+					limit = {
+						is_alive = yes
+						is_female = no
+						is_heir = no
+						OR = {
+							father ?= root.ruler
+							mother ?= root.ruler
+						}
+					}
+					save_scope_as = proposed_child
+				}
+			}
+		}
+	}
+
+	option = {
+		name = wotd_flora_and_fauna.31.a
+		trigger = {
+			exists = scope:proposed_child
+		}
+		owner = {
+			heir = {
+				kill_character = {
+					target = this
+					reason = vanished
+				}
+			}
+			set_as_designated_heir_with_reason_effect = {
+				target = scope:proposed_child
+				reason = preferred_heir_of_ruler
+			}
+		}
+	}
+
+	option = {
+		name = wotd_flora_and_fauna.31.b
+		trigger = {
+			exists = scope:walrus_consort
+			scope:walrus_consort = { is_alive = yes }
+		}
+		scope:walrus_consort = {
+			imprison_character_effect = {
+				years = 10
+			}
+		}
+		owner = { add_prestige = -15 }
+	}
+
+	after = { 
+		owner = { set_variable = wotd_discovered_walrus }
+	}
+}
+
+
+# Event 32: Return of the Cameleopards
+# IMAGE SOURCE (resize required → 1250x509 DDS):
+#   Preferred: G:\.shortcut-targets-by-id\10882e0-u2AqJh_nLAf1wMrL7wZE18w3P\Way of the Dodo\Flora & Fauna\Source Images\Rothschild's Giraffe - Michael Rothman.png (1800x1442)
+#   Fallback:  C:\Users\Edwar\Downloads\WOTDImages\ROTHSCHILD_GIRAFFE_eventPicture.png (512x256)
+#   Target:    main_menu/gfx/interface/illustrations/event/backgrounds/wotd/rothschild_giraffe.dds
+wotd_flora_and_fauna.32 = {
+	type = exploration_event
+	outcome = neutral
+	title = wotd_flora_and_fauna.32.title
+	desc = wotd_flora_and_fauna.32.desc
+	hide_portraits = yes
+	image = "gfx/interface/illustrations/event/backgrounds/wotd/rothschild_giraffe.dds"
+
+	trigger = {
+		exploration_progress > 0.05
+		leader ?= {
+			is_alive = yes
+		}
+		owner = { NOT = { has_variable = wotd_discovered_rothschild_giraffe } }
+		country_exists = c:ETH
+		location = {
+			region = region:ethiopia_region
+		}
+		area = { is_area_sea = no }
+	}
+
+	immediate = {
+		leader = { save_scope_as = explorer }
+		owner = { save_scope_as = discovery_country }
+		c:ETH = { save_scope_as = ethiopia }
+	}
+
+	option = {
+		name = wotd_flora_and_fauna.32.a
+		owner = { add_prestige = 10 }
+		c:ETH = {
+			add_opinion = {
+				target = scope:discovery_country
+				modifier = wotd_mocked_cameleopard
+			}
+		}
+	}
+
+	option = {
+		name = wotd_flora_and_fauna.32.b
+		trigger = {
+			country_exists = c:ETH
+			owner = {
+				NOT = { is_at_war_with = c:ETH }
+			}
+		}
+		if = {
+			limit = {
+				owner = {
+					NOT = { is_allied_with = { target = c:ETH } }
+				}
+			}
+			owner = {
+				create_alliance = { target = c:ETH }
+			}
+		}
+		else = {
+			owner = { add_prestige = 5 }
+		}
+		c:ETH = {
+			add_opinion = {
+				target = scope:discovery_country
+				modifier = wotd_ethiopian_cameleopard_gift
+			}
+		}
+	}
+
+	after = {
+		owner = { set_variable = wotd_discovered_rothschild_giraffe }
+	}
+}
+
+# Event 52: Cries in the Ice (Beluga chain opener; fires from monthly pool)
+wotd_flora_and_fauna.52 = {
+	type = exploration_event
+	outcome = neutral
+	title = wotd_flora_and_fauna.52.title
+	desc = wotd_flora_and_fauna.52.desc
+	hide_portraits = yes
+	image = "gfx/interface/illustrations/location/sea/ocean_bigger.dds"
+
+	trigger = {
+		exploration_progress > 0.05
+		leader ?= {
+			is_alive = yes
+		}
+		owner = {
+			NOT = { has_variable = wotd_discovered_beluga_whale }
+			NOT = { has_variable = wotd_beluga_cries_heard }
+		}
+		location = {
+			OR = {
+				area = area:labrador_sea_area
+				area = area:western_greenland_sea_zones_area
+				area = area:eastern_greenland_sea_area
+				area = area:hudson_bay_sea_zones_area
+				area = area:alaska_sea_zones_area
+			}
+		}
+		area = { is_area_sea = yes }
+	}
+
+	immediate = {
+		leader = { save_scope_as = explorer }
+		owner = { save_scope_as = discovery_country }
+		owner = {
+			add_country_modifier = { modifier = wotd_beluga_crew_panic years = 2 }
+		}
+	}
+
+	option = {
+		name = wotd_flora_and_fauna.52.a
+		change_exploration_progress = {
+			value = exploration_time
+			multiply = -0.02
+		}
+		hidden_effect = {
+			trigger_event_silently = {
+				id = wotd_flora_and_fauna.33
+				days = 30
+			}
+		}
+		custom_tooltip = wotd_custom_followup_event
+	}
+
+	option = {
+		name = wotd_flora_and_fauna.52.b
+		hidden_effect = {
+			trigger_event_silently = {
+				id = wotd_flora_and_fauna.33
+				days = 30
+			}
+		}
+		custom_tooltip = wotd_custom_followup_event
+	}
+
+	option = {
+		name = wotd_flora_and_fauna.52.c
+		owner = {
+			add_sailors = { value = monthly_sailors multiply = -2 }
+		}
+		hidden_effect = {
+			trigger_event_silently = {
+				id = wotd_flora_and_fauna.33
+				days = 30
+			}
+		}
+		custom_tooltip = wotd_custom_followup_event
+	}
+
+	after = {
+		owner = { set_variable = wotd_beluga_cries_heard }
+	}
+}
+
+# Event 33: The Boy that was a Beluga (chain follow-up from .52)
+# IMAGE SOURCE (resize required → 1250x509 DDS):
+#   Preferred: G:\.shortcut-targets-by-id\10882e0-u2AqJh_nLAf1wMrL7wZE18w3P\Way of the Dodo\Flora & Fauna\Source Images\Beluga Whales Swimming as a Pod - Michael Rothman.png (1800x1390)
+#   Fallback:  C:\Users\Edwar\Downloads\WOTDImages\BELUGA_WHALE_eventPicture.png (512x256)
+#   Target:    main_menu/gfx/interface/illustrations/event/backgrounds/wotd/beluga_whale.dds
+wotd_flora_and_fauna.33 = {
+	type = exploration_event
+	outcome = neutral
+	title = wotd_flora_and_fauna.33.title
+	desc = wotd_flora_and_fauna.33.desc
+	hide_portraits = yes
+	image = "gfx/interface/illustrations/event/backgrounds/wotd/beluga_whale.dds"
+
+	trigger = {
+		leader ?= {
+			is_alive = yes
+		}
+		owner = { has_variable = wotd_beluga_cries_heard }
+	}
+
+	immediate = {
+		leader = { save_scope_as = explorer }
+		owner = { save_scope_as = discovery_country }
+	}
+
+	option = {
+		name = wotd_flora_and_fauna.33.a
+		owner = {
+			add_gold = -10
+			remove_country_modifier = wotd_beluga_crew_panic
+			trigger_event_silently = {
+				id = wotd_flora_and_fauna.34
+				years = 1
+			}
+		}
+		custom_tooltip = wotd_custom_followup_event
+	}
+
+	option = {
+		name = wotd_flora_and_fauna.33.b
+		owner = {
+			remove_country_modifier = wotd_beluga_crew_panic
+			add_sailors = { value = monthly_sailors multiply = -6 }
+		}
+	}
+
+	after = {
+		owner = { set_variable = wotd_discovered_beluga_whale }
+	}
+}
+
+# Event 34: The Boy Saved by a Beluga (follow-up from .33.a; chain-only)
+# IMAGE SOURCE (resize required → 1250x509 DDS):
+#   Preferred: none in GDrive Source Images
+#   Fallback:  C:\Users\Edwar\Downloads\WOTDImages\BOY_SAVED_BELUGA_eventPicture.png (512x256)
+#   Target:    main_menu/gfx/interface/illustrations/event/backgrounds/wotd/boy_saved_beluga.dds
+wotd_flora_and_fauna.34 = {
+	type = country_event
+	outcome = neutral
+	title = wotd_flora_and_fauna.34.title
+	desc = wotd_flora_and_fauna.34.desc
+	hide_portraits = yes
+	image = "gfx/interface/illustrations/event/backgrounds/wotd/boy_saved_beluga.dds"
+
+	option = {
+		name = wotd_flora_and_fauna.34.a
+		add_prestige = 5
+	}
+}
+
+# Event 35: Tuatara - Whiro's Messengers of Death
+# IMAGE SOURCE (resize required → 1250x509 DDS):
+#   Preferred: check GDrive Flora & Fauna\Source Images for Tuatara
+#   Fallback:  C:\Users\Edwar\Downloads\WOTDImages\TUATARA_eventPicture.png (512x256)
+#   Target:    main_menu/gfx/interface/illustrations/event/backgrounds/wotd/tuatara.dds
+wotd_flora_and_fauna.35 = {
+	type = exploration_event
+	outcome = neutral
+	title = wotd_flora_and_fauna.35.title
+	desc = wotd_flora_and_fauna.35.desc
+	hide_portraits = yes
+	image = "gfx/interface/illustrations/event/backgrounds/wotd/tuatara.dds"
+
+	trigger = {
+		exploration_progress > 0.05
+		leader ?= { is_alive = yes }
+		owner = { NOT = { has_variable = wotd_discovered_tuatara } }
+		location = {
+			region = region:new_zealand_region
+		}
+		area = { is_area_sea = no }
+	}
+
+	immediate = {
+		leader = { save_scope_as = explorer }
+		owner = { save_scope_as = discovery_country }
+	}
+
+	option = {
+		name = wotd_flora_and_fauna.35.a
+		random = {
+			chance = 25
+			owner = { add_stability = stability_weak_penalty }
+		}
+	}
+
+	option = {
+		name = wotd_flora_and_fauna.35.b
+		location = {
+			add_location_modifier = {
+				modifier = wotd_tuatara_dissent_modifier
+				years = 10
+				mode = add_and_extend
+			}
+		}
+		decrease_peril_effect = {
+			CHANGE = wotd_peril_small_value
+		}
+	}
+
+	after = {
+		owner = { set_variable = wotd_discovered_tuatara }
+	}
+}
+
+# Event 36: Monarch Butterflies
+# IMAGE SOURCE (resize required → 1250x509 DDS):
+#   Preferred: check GDrive Flora & Fauna\Source Images for Monarch
+#   Fallback:  C:\Users\Edwar\Downloads\WOTDImages\MONARCH_BUTTERFLIES_eventPicture.png (512x256)
+#   Target:    main_menu/gfx/interface/illustrations/event/backgrounds/wotd/monarch_butterflies.dds
+wotd_flora_and_fauna.36 = {
+	type = exploration_event
+	outcome = neutral
+	title = wotd_flora_and_fauna.36.title
+	desc = wotd_flora_and_fauna.36.desc
+	hide_portraits = yes
+	image = "gfx/interface/illustrations/event/backgrounds/wotd/monarch_butterflies.dds"
+
+	trigger = {
+		exploration_progress > 0.05
+		leader ?= { is_alive = yes }
+		owner = { NOT = { has_variable = wotd_discovered_monarch_butterflies } }
+		location = {
+			OR = {
+				area = area:cascadia_area
+				area = area:california_area
+			}
+		}
+		area = { is_area_sea = no }
+	}
+
+	immediate = {
+		leader = { save_scope_as = explorer }
+		owner = { save_scope_as = discovery_country }
+	}
+
+	option = {
+		name = wotd_flora_and_fauna.36.a
+		owner = {
+			add_country_modifier = { modifier = wotd_monarch_toxin_modifier years = 20 }
+		}
+	}
+
+	option = {
+		name = wotd_flora_and_fauna.36.b
+		owner = {
+			add_gold = -5
+			trigger_event_silently = {
+				id = wotd_flora_and_fauna.37
+				years = 1
+			}
+		}
+		custom_tooltip = wotd_custom_followup_event
+	}
+
+	after = {
+		owner = { set_variable = wotd_discovered_monarch_butterflies }
+	}
+}
+
+# Event 37: Tiny Vivarium (follow-up from .36.b; chain-only)
+# IMAGE SOURCE (resize required → 1250x509 DDS):
+#   Preferred: none in GDrive
+#   Fallback:  C:\Users\Edwar\Downloads\WOTDImages\VIVARIUM_TINY_eventPicture.png (512x256)
+#   Target:    main_menu/gfx/interface/illustrations/event/backgrounds/wotd/vivarium_tiny.dds
+wotd_flora_and_fauna.37 = {
+	type = country_event
+	outcome = neutral
+	title = wotd_flora_and_fauna.37.title
+	desc = wotd_flora_and_fauna.37.desc
+	hide_portraits = yes
+	image = "gfx/interface/illustrations/event/backgrounds/wotd/vivarium_tiny.dds"
+
+	option = {
+		name = wotd_flora_and_fauna.37.a
+		add_country_modifier = { modifier = wotd_tiny_vivarium_modifier years = 15 }
+		add_prestige = 5
+	}
+}
+
+# Event 38: Kinkajou
+# IMAGE SOURCE (resize required → 1250x509 DDS):
+#   Preferred: check GDrive Source Images for Kinkajou
+#   Fallback:  C:\Users\Edwar\Downloads\WOTDImages\KINKAJOU_eventPicture.png (512x256)
+#   Target:    main_menu/gfx/interface/illustrations/event/backgrounds/wotd/kinkajou.dds
+wotd_flora_and_fauna.38 = {
+	type = country_event
+	outcome = neutral
+	title = wotd_flora_and_fauna.38.title
+	desc = wotd_flora_and_fauna.38.desc
+	hide_portraits = yes
+	image = "gfx/interface/illustrations/event/backgrounds/wotd/kinkajou.dds"
+
+	trigger = {
+		NOT = { has_variable = wotd_discovered_kinkajou }
+		OR = {
+			any_subject = {
+				is_subject_type = colonial_nation
+				OR = {
+					any_owned_location = { region = region:brazil_region }
+					any_owned_location = { region = region:andes_region }
+					any_owned_location = { region = region:colombia_region }
+					any_owned_location = { region = region:mesoamerica_region }
+					any_owned_location = { region = region:central_america_region }
+				}
+			}
+			any_owned_location = {
+				OR = {
+					region = region:brazil_region
+					region = region:andes_region
+					region = region:colombia_region
+					region = region:mesoamerica_region
+				}
+			}
+		}
+	}
+
+	immediate = {
+		save_scope_as = discovery_country
+	}
+
+	option = {
+		name = wotd_flora_and_fauna.38.a
+		trigger = {
+			any_subject = {
+				is_subject_type = colonial_nation
+				any_owned_location = { region = region:brazil_region }
+			}
+		}
+		random_subject = {
+			limit = {
+				is_subject_type = colonial_nation
+				any_owned_location = { region = region:brazil_region }
+			}
+			add_liberty_desire = liberty_desire_mild_plus
+		}
+	}
+
+	option = {
+		name = wotd_flora_and_fauna.38.b
+		trigger = {
+			any_subject = {
+				is_subject_type = colonial_nation
+				any_owned_location = { region = region:andes_region }
+			}
+		}
+		random_subject = {
+			limit = {
+				is_subject_type = colonial_nation
+				any_owned_location = { region = region:andes_region }
+			}
+			add_liberty_desire = liberty_desire_mild_plus
+		}
+	}
+
+	option = {
+		name = wotd_flora_and_fauna.38.c
+		trigger = {
+			any_subject = {
+				is_subject_type = colonial_nation
+				any_owned_location = { region = region:colombia_region }
+			}
+		}
+		random_subject = {
+			limit = {
+				is_subject_type = colonial_nation
+				any_owned_location = { region = region:colombia_region }
+			}
+			add_liberty_desire = liberty_desire_mild_plus
+		}
+	}
+
+	option = {
+		name = wotd_flora_and_fauna.38.d
+		trigger = {
+			any_subject = {
+				is_subject_type = colonial_nation
+				OR = {
+					any_owned_location = { region = region:mesoamerica_region }
+					any_owned_location = { region = region:central_america_region }
+				}
+			}
+		}
+		random_subject = {
+			limit = {
+				is_subject_type = colonial_nation
+				OR = {
+					any_owned_location = { region = region:mesoamerica_region }
+					any_owned_location = { region = region:central_america_region }
+				}
+			}
+			add_liberty_desire = liberty_desire_mild_plus
+		}
+	}
+
+	option = {
+		name = wotd_flora_and_fauna.38.e
+		add_prestige = 5
+	}
+
+	after = {
+		set_variable = wotd_discovered_kinkajou
+	}
+}
+
+# Event 39: Guam Kingfisher
+# IMAGE SOURCE (resize required → 1250x509 DDS):
+#   Preferred: check GDrive Source Images for Guam Kingfisher
+#   Fallback:  C:\Users\Edwar\Downloads\WOTDImages\GUAM_KINGFISHER_eventPicture.png (512x256)
+#   Target:    main_menu/gfx/interface/illustrations/event/backgrounds/wotd/guam_kingfisher.dds
+wotd_flora_and_fauna.39 = {
+	type = exploration_event
+	outcome = neutral
+	title = wotd_flora_and_fauna.39.title
+	desc = wotd_flora_and_fauna.39.desc
+	hide_portraits = yes
+	image = "gfx/interface/illustrations/event/backgrounds/wotd/guam_kingfisher.dds"
+
+	trigger = {
+		exploration_progress > 0.05
+		leader ?= { is_alive = yes }
+		owner = { NOT = { has_variable = wotd_discovered_guam_kingfisher } }
+		location = {
+			area = area:marianas_area
+		}
+	}
+
+	immediate = {
+		leader = { save_scope_as = explorer }
+		owner = { save_scope_as = discovery_country }
+	}
+
+	option = {
+		name = wotd_flora_and_fauna.39.a
+		owner = {
+			add_gold = -25
+			add_sailors = { value = monthly_sailors multiply = -3 }
+		}
+		increase_peril_effect = {
+			CHANGE = wotd_peril_medium_value
+		}
+	}
+
+	option = {
+		name = wotd_flora_and_fauna.39.b
+		trigger = {
+			owner = {
+				OR = {
+					any_owned_location = {
+						region = region:micronesia_region
+						NOT = { area = area:marianas_area }
+					}
+					any_subject = {
+						any_owned_location = {
+							region = region:micronesia_region
+							NOT = { area = area:marianas_area }
+						}
+					}
+				}
+			}
+		}
+		owner = { add_gold = -10 }
+		decrease_peril_effect = {
+			CHANGE = wotd_peril_small_value
+		}
+	}
+
+	option = {
+		name = wotd_flora_and_fauna.39.c
+		trigger = {
+			owner = {
+				NOR = {
+					any_owned_location = {
+						region = region:micronesia_region
+						NOT = { area = area:marianas_area }
+					}
+					any_subject = {
+						any_owned_location = {
+							region = region:micronesia_region
+							NOT = { area = area:marianas_area }
+						}
+					}
+				}
+			}
+		}
+		owner = {
+			add_gold = -15
+			add_sailors = { value = monthly_sailors multiply = -2 }
+		}
+		increase_peril_effect = {
+			CHANGE = wotd_peril_small_value
+		}
+	}
+
+	after = {
+		owner = { set_variable = wotd_discovered_guam_kingfisher }
+	}
+}
+
+# Event 40: Falkland Islands Wolf
+# IMAGE SOURCE (resize required → 1250x509 DDS):
+#   Preferred: check GDrive Source Images for Falkland Wolf
+#   Fallback:  C:\Users\Edwar\Downloads\WOTDImages\FALKLAND_ISLAND_WOLF_eventPicture.png (512x256)
+#   Target:    main_menu/gfx/interface/illustrations/event/backgrounds/wotd/falkland_island_wolf.dds
+wotd_flora_and_fauna.40 = {
+	type = exploration_event
+	outcome = neutral
+	title = wotd_flora_and_fauna.40.title
+	desc = wotd_flora_and_fauna.40.desc
+	hide_portraits = yes
+	image = "gfx/interface/illustrations/event/backgrounds/wotd/falkland_island_wolf.dds"
+
+	trigger = {
+		exploration_progress > 0.05
+		leader ?= { is_alive = yes }
+		owner = { NOT = { has_variable = wotd_discovered_falkland_wolf } }
+		location = {
+			area = area:falklands_area
+		}
+	}
+
+	immediate = {
+		leader = { save_scope_as = explorer }
+		owner = { save_scope_as = discovery_country }
+	}
+
+	option = {
+		name = wotd_flora_and_fauna.40.a
+		owner = { add_prestige = 5 }
+	}
+
+	option = {
+		name = wotd_flora_and_fauna.40.b
+		owner = { add_gold = -15 }
+		location = {
+			add_location_modifier = {
+				modifier = wotd_falkland_sheep_dog
+				years = 50
+				mode = add_and_extend
+			}
+		}
+	}
+
+	after = {
+		owner = { set_variable = wotd_discovered_falkland_wolf }
+	}
+}
+
+# Event 41: Przewalski's Horse / Takhi
+# IMAGE SOURCE (resize required → 1250x509 DDS):
+#   Preferred: check GDrive Source Images for Przewalski
+#   Fallback:  C:\Users\Edwar\Downloads\WOTDImages\PRZEWALKSHI_HORSE_eventPicture.png (512x256)
+#   Target:    main_menu/gfx/interface/illustrations/event/backgrounds/wotd/przewalski_horse.dds
+wotd_flora_and_fauna.41 = {
+	type = exploration_event
+	outcome = neutral
+	title = wotd_flora_and_fauna.41.title
+	desc = wotd_flora_and_fauna.41.desc
+	hide_portraits = yes
+	image = "gfx/interface/illustrations/event/backgrounds/wotd/przewalski_horse.dds"
+
+	trigger = {
+		exploration_progress > 0.05
+		leader ?= { is_alive = yes }
+		owner = {
+			NOT = { has_variable = wotd_discovered_przewalski_horse }
+			OR = {
+				culture = { has_culture_group = culture_group:mongolian_group }
+				culture = { has_culture_group = culture_group:jurchen_group }
+				government_type = government_type:steppe_horde
+				capital ?= { region = region:mongolia_region }
+				capital ?= { region = region:manchuria_region }
+			}
+		}
+		location = {
+			OR = {
+				region = region:mongolia_region
+				region = region:manchuria_region
+				region = region:steppes_region
+			}
+		}
+		area = { is_area_sea = no }
+	}
+
+	immediate = {
+		leader = { save_scope_as = explorer }
+		owner = { save_scope_as = discovery_country }
+	}
+
+	option = {
+		name = wotd_flora_and_fauna.41.a
+		owner = {
+			add_country_modifier = { modifier = wotd_takhi_cavalry_modifier years = 25 }
+		}
+	}
+
+	option = {
+		name = wotd_flora_and_fauna.41.b
+		owner = {
+			add_country_modifier = { modifier = wotd_takhi_harmony_modifier years = 20 }
+		}
+	}
+
+	after = {
+		owner = { set_variable = wotd_discovered_przewalski_horse }
+	}
+}
+
+# Event 42: Last of the Aurochs
+# IMAGE SOURCE (resize required → 1250x509 DDS):
+#   Preferred: check GDrive Source Images for Auroch
+#   Fallback:  C:\Users\Edwar\Downloads\WOTDImages\AUROCH_eventPicture.png (512x256)
+#   Target:    main_menu/gfx/interface/illustrations/event/backgrounds/wotd/auroch.dds
+wotd_flora_and_fauna.42 = {
+	type = country_event
+	outcome = neutral
+	title = wotd_flora_and_fauna.42.title
+	desc = wotd_flora_and_fauna.42.desc
+	hide_portraits = yes
+	image = "gfx/interface/illustrations/event/backgrounds/wotd/auroch.dds"
+
+	trigger = {
+		NOT = { has_variable = wotd_discovered_auroch }
+		current_date < 1610.1.1
+		any_owned_location = { area = area:mazovia_area }
+	}
+
+	immediate = {
+		save_scope_as = discovery_country
+		random_owned_location = {
+			limit = { area = area:mazovia_area }
+			save_scope_as = auroch_forest
+		}
+	}
+
+	option = {
+		name = wotd_flora_and_fauna.42.a
+		add_gold = 50
+		add_prestige = 5
+	}
+
+	option = {
+		name = wotd_flora_and_fauna.42.b
+		scope:auroch_forest = {
+			add_location_modifier = {
+				modifier = wotd_auroch_game_reserve
+				years = 100
+				mode = add_and_extend
+			}
+		}
+	}
+
+	option = {
+		name = wotd_flora_and_fauna.42.c
+		add_prestige = 15
+	}
+
+	after = {
+		set_variable = wotd_discovered_auroch
+	}
+}
+
+# Event 43: Cuban Solenodon
+# IMAGE SOURCE (resize required → 1250x509 DDS):
+#   Preferred: check GDrive Source Images for Solenodon
+#   Fallback:  C:\Users\Edwar\Downloads\WOTDImages\CUBAN_SOLENODON_eventPicture.png (512x256)
+#   Target:    main_menu/gfx/interface/illustrations/event/backgrounds/wotd/cuban_solenodon.dds
+wotd_flora_and_fauna.43 = {
+	type = country_event
+	outcome = neutral
+	title = wotd_flora_and_fauna.43.title
+	desc = wotd_flora_and_fauna.43.desc
+	hide_portraits = yes
+	image = "gfx/interface/illustrations/event/backgrounds/wotd/cuban_solenodon.dds"
+
+	trigger = {
+		NOT = { has_variable = wotd_discovered_cuban_solenodon }
+		any_owned_location = {
+			OR = {
+				area = area:cuba_area
+				area = area:hispaniola_area
+			}
+		}
+	}
+
+	immediate = {
+		save_scope_as = discovery_country
+	}
+
+	option = {
+		name = wotd_flora_and_fauna.43.a
+		add_country_modifier = { modifier = wotd_solenodon_pest_control years = 50 }
+	}
+
+	option = {
+		name = wotd_flora_and_fauna.43.b
+		add_prestige = -5
+	}
+
+	after = {
+		set_variable = wotd_discovered_cuban_solenodon
+	}
+}
+
+# Event 44: Siberian Tiger
+# IMAGE SOURCE (resize required → 1250x509 DDS):
+#   Preferred: check GDrive Source Images for Siberian Tiger
+#   Fallback:  C:\Users\Edwar\Downloads\WOTDImages\SIBERIAN_TIGER_eventPicture.png (512x256)
+#   Target:    main_menu/gfx/interface/illustrations/event/backgrounds/wotd/siberian_tiger.dds
+wotd_flora_and_fauna.44 = {
+	type = exploration_event
+	outcome = neutral
+	title = wotd_flora_and_fauna.44.title
+	desc = wotd_flora_and_fauna.44.desc
+	hide_portraits = yes
+	image = "gfx/interface/illustrations/event/backgrounds/wotd/siberian_tiger.dds"
+
+	trigger = {
+		exploration_progress > 0.05
+		leader ?= { is_alive = yes }
+		owner = { NOT = { has_variable = wotd_discovered_siberian_tiger } }
+		location = {
+			OR = {
+				region = region:manchuria_region
+				area = area:lower_amur_area
+				area = area:middle_amur_area
+				region = region:korea_region
+				area = area:hunan_area
+				area = area:hubei_area
+			}
+		}
+		area = { is_area_sea = no }
+	}
+
+	immediate = {
+		leader = { save_scope_as = explorer }
+		owner = { save_scope_as = discovery_country }
+	}
+
+	option = {
+		name = wotd_flora_and_fauna.44.a
+		trigger = {
+			owner = { ruler ?= { has_trait = cruel } }
+		}
+		owner = { add_stability = stability_weak_penalty }
+	}
+
+	option = {
+		name = wotd_flora_and_fauna.44.b
+		trigger = {
+			owner = { culture = { has_culture_group = culture_group:chinese_group } }
+		}
+		owner = { add_prestige = 10 }
+	}
+
+	option = {
+		name = wotd_flora_and_fauna.44.c
+		trigger = {
+			location = {
+				OR = {
+					area = area:hunan_area
+					area = area:hubei_area
+				}
+			}
+		}
+		location = {
+			add_location_modifier = {
+				modifier = wotd_tiger_mountain_modifier
+				years = 25
+				mode = add_and_extend
+			}
+		}
+		owner = {
+			random = {
+				chance = 25
+				add_stability = stability_weak_penalty
+			}
+		}
+	}
+
+	option = {
+		name = wotd_flora_and_fauna.44.d
+		trigger = {
+			OR = {
+				owner = { culture = culture:korean_culture }
+				location = { region = region:korea_region }
+			}
+		}
+		owner = { add_stability = stability_mild_bonus }
+	}
+
+	option = {
+		name = wotd_flora_and_fauna.44.e
+		trigger = {
+			owner = {
+				OR = {
+					culture = { has_culture_group = culture_group:jurchen_group }
+					government_type = government_type:steppe_horde
+					capital ?= { region = region:manchuria_region }
+				}
+			}
+			location = { region = region:manchuria_region }
+		}
+		owner = {
+			add_prestige = 10
+			add_country_modifier = { modifier = wotd_takhi_cavalry_modifier years = 15 }
+		}
+	}
+
+	option = {
+		name = wotd_flora_and_fauna.44.f
+		trigger = {
+			owner = {
+				NOR = {
+					ruler ?= { has_trait = cruel }
+					culture = { has_culture_group = culture_group:chinese_group }
+				}
+			}
+		}
+		change_exploration_progress = {
+			value = exploration_time
+			multiply = 0.03
+		}
+		owner = { add_prestige = 5 }
+	}
+
+	option = {
+		name = wotd_flora_and_fauna.44.g
+		trigger = {
+			owner = { ruler ?= { has_trait = cruel } }
+		}
+		owner = { add_prestige = 5 }
+	}
+
+	after = {
+		owner = { set_variable = wotd_discovered_siberian_tiger }
+	}
+}
+
+# Event 45: Whooping Cranes / Origami Cranes
+# IMAGE SOURCE (resize required → 1250x509 DDS):
+#   Preferred: check GDrive Source Images for Whooping Cranes
+#   Fallback:  C:\Users\Edwar\Downloads\WOTDImages\WHOOPING_CRANES_eventPicture.png (512x256)
+#   Target:    main_menu/gfx/interface/illustrations/event/backgrounds/wotd/whooping_cranes.dds
+wotd_flora_and_fauna.45 = {
+	type = country_event
+	outcome = neutral
+	title = wotd_flora_and_fauna.45.title
+	desc = wotd_flora_and_fauna.45.desc
+	hide_portraits = yes
+	image = "gfx/interface/illustrations/event/backgrounds/wotd/whooping_cranes.dds"
+
+	trigger = {
+		NOT = { has_variable = wotd_discovered_whooping_cranes }
+		NOT = { culture = { has_culture_group = culture_group:japanese_group } }
+		any_owned_location = {
+			continent = continent:america
+		}
+	}
+
+	immediate = {
+		save_scope_as = discovery_country
+		random_country = {
+			limit = {
+				culture = { has_culture_group = culture_group:japanese_group }
+				any_owned_location = { region = region:japan_region }
+			}
+			save_scope_as = japan_court
+		}
+	}
+
+	option = {
+		name = wotd_flora_and_fauna.45.a
+		trigger = { exists = scope:japan_court }
+		scope:japan_court = {
+			add_opinion = {
+				target = scope:discovery_country
+				modifier = wotd_origami_cranes_gift
+			}
+		}
+		add_gold = -10
+	}
+
+	option = {
+		name = wotd_flora_and_fauna.45.b
+		trigger = {
+			ruler ?= { NOT = { has_trait = industrious } }
+		}
+		ruler ?= { add_trait = trait:industrious }
+	}
+
+	option = {
+		name = wotd_flora_and_fauna.45.c
+		add_gold = -25
+		add_prestige = 10
+	}
+
+	option = {
+		name = wotd_flora_and_fauna.45.d
+		add_stability = stability_mild_bonus
+	}
+
+	after = {
+		set_variable = wotd_discovered_whooping_cranes
+	}
+}
+
+# Event 46: Baiji - Goddess of the Yangtze
+# IMAGE SOURCE (resize required → 1250x509 DDS):
+#   Preferred: check GDrive Source Images for Baiji
+#   Fallback:  C:\Users\Edwar\Downloads\WOTDImages\BAIJI_eventPicture.png (512x256)
+#   Target:    main_menu/gfx/interface/illustrations/event/backgrounds/wotd/baiji.dds
+wotd_flora_and_fauna.46 = {
+	type = country_event
+	outcome = neutral
+	title = wotd_flora_and_fauna.46.title
+	desc = wotd_flora_and_fauna.46.desc
+	hide_portraits = yes
+	image = "gfx/interface/illustrations/event/backgrounds/wotd/baiji.dds"
+
+	trigger = {
+		NOT = { has_variable = wotd_discovered_baiji }
+		any_owned_location = {
+			OR = {
+				area = area:jiangnan_area
+				area = area:hubei_area
+				area = area:hunan_area
+			}
+		}
+	}
+
+	immediate = {
+		save_scope_as = discovery_country
+	}
+
+	option = {
+		name = wotd_flora_and_fauna.46.a
+		every_owned_location = {
+			limit = {
+				OR = {
+					area = area:jiangnan_area
+					area = area:hubei_area
+					area = area:hunan_area
+				}
+			}
+			add_location_modifier = {
+				modifier = wotd_baiji_prosperity_modifier
+				years = 25
+				mode = add_and_extend
+			}
+		}
+	}
+
+	option = {
+		name = wotd_flora_and_fauna.46.b
+		add_prestige = 5
+	}
+
+	after = {
+		set_variable = wotd_discovered_baiji
+	}
+}
+
+# Event 47: Takahe - Omen of the Southern Winter
+# IMAGE SOURCE (resize required → 1250x509 DDS):
+#   Preferred: check GDrive Source Images for Takahe
+#   Fallback:  C:\Users\Edwar\Downloads\WOTDImages\TAKAHE_eventPicture.png (512x256)
+#   Target:    main_menu/gfx/interface/illustrations/event/backgrounds/wotd/takahe.dds
+wotd_flora_and_fauna.47 = {
+	type = exploration_event
+	outcome = neutral
+	title = wotd_flora_and_fauna.47.title
+	desc = wotd_flora_and_fauna.47.desc
+	hide_portraits = yes
+	image = "gfx/interface/illustrations/event/backgrounds/wotd/takahe.dds"
+
+	trigger = {
+		exploration_progress > 0.05
+		leader ?= { is_alive = yes }
+		owner = { NOT = { has_variable = wotd_discovered_takahe } }
+		location = {
+			OR = {
+				area = area:south_island_area
+				area = area:north_island_area
+			}
+		}
+		area = { is_area_sea = no }
+	}
+
+	immediate = {
+		leader = { save_scope_as = explorer }
+		owner = { save_scope_as = discovery_country }
+	}
+
+	option = {
+		name = wotd_flora_and_fauna.47.a
+		owner = { add_gold = -15 }
+		random = {
+			chance = 50
+			location = {
+				add_location_modifier = {
+					modifier = wotd_takahe_harsh_winter
+					years = 5
+					mode = add_and_extend
+				}
+			}
+		}
+		decrease_peril_effect = {
+			CHANGE = wotd_peril_small_value
+		}
+	}
+
+	option = {
+		name = wotd_flora_and_fauna.47.b
+		random = {
+			chance = 75
+			location = {
+				add_location_modifier = {
+					modifier = wotd_takahe_harsh_winter
+					years = 8
+					mode = add_and_extend
+				}
+			}
+			increase_peril_effect = {
+				CHANGE = wotd_peril_medium_value
+			}
+		}
+	}
+
+	after = {
+		owner = { set_variable = wotd_discovered_takahe }
+	}
+}
+
+# Event 48: Timber Rattlesnake
+# IMAGE SOURCE (resize required → 1250x509 DDS):
+#   Preferred: check GDrive Source Images for Timber Rattlesnake
+#   Fallback:  C:\Users\Edwar\Downloads\WOTDImages\TIMBER_RATTLESNAKE_eventPicture.png (512x256)
+#   Target:    main_menu/gfx/interface/illustrations/event/backgrounds/wotd/timber_rattlesnake.dds
+wotd_flora_and_fauna.48 = {
+	type = country_event
+	outcome = neutral
+	title = wotd_flora_and_fauna.48.title
+	desc = wotd_flora_and_fauna.48.desc
+	hide_portraits = yes
+	image = "gfx/interface/illustrations/event/backgrounds/wotd/timber_rattlesnake.dds"
+
+	trigger = {
+		NOT = { has_variable = wotd_discovered_timber_rattlesnake }
+		OR = {
+			is_subject_type = colonial_nation
+			any_subject = { is_subject_type = colonial_nation }
+			any_owned_location = {
+				OR = {
+					area = area:ohio_area
+					area = area:mississippi_area
+					continent = continent:america
+				}
+			}
+		}
+	}
+
+	immediate = {
+		save_scope_as = discovery_country
+	}
+
+	option = {
+		name = wotd_flora_and_fauna.48.a
+		if = {
+			limit = { is_subject_type = colonial_nation }
+			add_liberty_desire = liberty_desire_mild_plus
+			add_country_modifier = { modifier = wotd_dont_tread_on_me years = 20 }
+		}
+		else = {
+			random_subject = {
+				limit = { is_subject_type = colonial_nation }
+				add_liberty_desire = liberty_desire_mild_plus
+			}
+			add_country_modifier = { modifier = wotd_dont_tread_on_me years = 20 }
+		}
+		add_prestige = 5
+	}
+
+	option = {
+		name = wotd_flora_and_fauna.48.b
+		add_stability = stability_mild_bonus
+		if = {
+			limit = { is_subject_type = colonial_nation }
+			add_liberty_desire = liberty_desire_mild_minus
+		}
+		else = {
+			random_subject = {
+				limit = { is_subject_type = colonial_nation }
+				add_liberty_desire = liberty_desire_mild_minus
+			}
+		}
+	}
+
+	after = {
+		set_variable = wotd_discovered_timber_rattlesnake
+	}
+}
+
+# Event 49: Californian Condor
+# IMAGE SOURCE (resize required → 1250x509 DDS):
+#   Preferred: check GDrive Source Images for Condor
+#   Fallback:  C:\Users\Edwar\Downloads\WOTDImages\CALIFORNIAN_CONDOR_eventPicture.png (512x256)
+#   Target:    main_menu/gfx/interface/illustrations/event/backgrounds/wotd/californian_condor.dds
+wotd_flora_and_fauna.49 = {
+	type = exploration_event
+	outcome = neutral
+	title = wotd_flora_and_fauna.49.title
+	desc = wotd_flora_and_fauna.49.desc
+	hide_portraits = yes
+	image = "gfx/interface/illustrations/event/backgrounds/wotd/californian_condor.dds"
+
+	trigger = {
+		exploration_progress > 0.05
+		leader ?= { is_alive = yes }
+		owner = { NOT = { has_variable = wotd_discovered_californian_condor } }
+		location = {
+			OR = {
+				area = area:california_area
+				area = area:cascadia_area
+				region = region:andes_region
+			}
+		}
+		area = { is_area_sea = no }
+	}
+
+	immediate = {
+		leader = { save_scope_as = explorer }
+		owner = { save_scope_as = discovery_country }
+	}
+
+	option = {
+		name = wotd_flora_and_fauna.49.a
+		owner = {
+			add_country_modifier = { modifier = wotd_condor_creator_rites years = 20 }
+			add_prestige = 5
+		}
+	}
+
+	option = {
+		name = wotd_flora_and_fauna.49.b
+		owner = {
+			add_country_modifier = { modifier = wotd_condor_destroyer_rites years = 20 }
+			add_prestige = 5
+		}
+	}
+
+	after = {
+		owner = { set_variable = wotd_discovered_californian_condor }
+	}
+}
+
+# Event 50: Spix's Macaw
+# IMAGE SOURCE (resize required → 1250x509 DDS):
+#   Preferred: check GDrive Source Images for Spix's Macaw
+#   Fallback:  C:\Users\Edwar\Downloads\WOTDImages\SPIXS_MACAW_eventPicture.png (512x256)
+#   Target:    main_menu/gfx/interface/illustrations/event/backgrounds/wotd/spixs_macaw.dds
+wotd_flora_and_fauna.50 = {
+	type = country_event
+	outcome = neutral
+	title = wotd_flora_and_fauna.50.title
+	desc = wotd_flora_and_fauna.50.desc
+	hide_portraits = yes
+	image = "gfx/interface/illustrations/event/backgrounds/wotd/spixs_macaw.dds"
+
+	trigger = {
+		NOT = { has_variable = wotd_discovered_spixs_macaw }
+		any_owned_location = {
+			OR = {
+				province_definition = province_definition:sao_francisco_province
+				province_definition = province_definition:upper_sao_francisco_province
+				region = region:brazil_region
+			}
+		}
+	}
+
+	immediate = {
+		save_scope_as = discovery_country
+		random_owned_location = {
+			limit = {
+				OR = {
+					province_definition = province_definition:sao_francisco_province
+					province_definition = province_definition:upper_sao_francisco_province
+					region = region:brazil_region
+				}
+			}
+			save_scope_as = caatinga_location
+		}
+	}
+
+	option = {
+		name = wotd_flora_and_fauna.50.a
+		add_country_modifier = { modifier = wotd_spix_husbandry_modifier years = 20 }
+	}
+
+	option = {
+		name = wotd_flora_and_fauna.50.b
+		add_gold = -40
+		scope:caatinga_location = {
+			add_location_modifier = {
+				modifier = wotd_spix_irrigation_modifier
+				years = 30
+				mode = add_and_extend
+			}
+		}
+	}
+
+	option = {
+		name = wotd_flora_and_fauna.50.c
+		add_prestige = 5
+		add_gold = -10
+	}
+
+	after = {
+		set_variable = wotd_discovered_spixs_macaw
+	}
+}
+
+# Event 51: Southern Great Whale (Southern Right Whale)
+# IMAGE SOURCE (resize required → 1250x509 DDS):
+#   Preferred: none in GDrive Source Images (Blue Whale art is a different species)
+#   Fallback:  C:\Users\Edwar\Downloads\WOTDImages\WHALE_eventPicture.png (512x256)
+#   Target:    main_menu/gfx/interface/illustrations/event/backgrounds/wotd/southern_great_whale.dds
+wotd_flora_and_fauna.51 = {
+	type = exploration_event
+	outcome = neutral
+	title = wotd_flora_and_fauna.51.title
+	desc = wotd_flora_and_fauna.51.desc
+	hide_portraits = yes
+	image = "gfx/interface/illustrations/event/backgrounds/wotd/southern_great_whale.dds"
+
+	trigger = {
+		exploration_progress > 0.05
+		leader ?= { is_alive = yes }
+		owner = { NOT = { has_variable = wotd_discovered_southern_great_whale } }
+		location = {
+			OR = {
+				area = area:southern_africa_coast_area
+				area = area:karoo_coast_area
+				area = area:southern_australia_high_sea_zones_area
+				area = area:new_zealand_sea_zones_area
+				area = area:la_plata_sea_zones_area
+				area = area:brazil_sea_zones_area
+				area = area:andes_sea_zones_area
+			}
+		}
+		area = { is_area_sea = yes }
+	}
+
+	immediate = {
+		leader = { save_scope_as = explorer }
+		owner = { save_scope_as = discovery_country }
+	}
+
+	option = {
+		name = wotd_flora_and_fauna.51.a
+		change_exploration_progress = {
+			value = exploration_time
+			multiply = 0.05
+		}
+		owner = { add_prestige = 5 }
+	}
+
+	option = {
+		name = wotd_flora_and_fauna.51.b
+		change_exploration_progress = {
+			value = exploration_time
+			multiply = -0.2
+		}
+		decrease_peril_effect = {
+			CHANGE = wotd_peril_large_value
+		}
+		owner = {
+			add_country_modifier = { modifier = wotd_southern_whale_oil_modifier years = 3 }
+		}
+	}
+
+	option = {
+		name = wotd_flora_and_fauna.51.c
+		owner = { add_prestige = 3 }
+	}
+
+	after = {
+		owner = { set_variable = wotd_discovered_southern_great_whale }
+	}
+}
+
+

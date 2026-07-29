@@ -1,13 +1,19 @@
-﻿colonial_charter_monthly_pulse = {
-	on_actions = {
-		#wotd_colonial_charter_monthly
-	}
-}
+﻿# colonial_charter_monthly_pulse = {
+# 	on_actions = {
+# 		#wotd_colonial_charter_monthly
+# 	}
+# }
 
 on_exploration_monthly_pulse = {
 	on_actions = {
 		delay = { days = { 10 15 } }
 		wotd_exploration_monthly
+	}
+}
+
+monthly_country_pulse = {
+	on_actions = {
+		wotd_flora_country_monthly
 	}
 }
 
@@ -46,10 +52,40 @@ wotd_exploration_monthly = {
 		1 = wotd_flora_and_fauna.28 # Rampant Mandrill Horde
 		1 = wotd_flora_and_fauna.29 # Komodo Dragon
 		1 = wotd_flora_and_fauna.30 # Central Beared Dragon
+		1 = wotd_flora_and_fauna.31 # Walrus
+		1 = wotd_flora_and_fauna.32 # Rothschild Giraffe
+		1 = wotd_flora_and_fauna.52 # Beluga Whale (cries in the ice)
+		1 = wotd_flora_and_fauna.35 # Tuatara
+		1 = wotd_flora_and_fauna.36 # Monarch Butterflies
+		1 = wotd_flora_and_fauna.39 # Guam Kingfisher
+		1 = wotd_flora_and_fauna.40 # Falkland Wolf
+		1 = wotd_flora_and_fauna.41 # Przewalski Horse
+		1 = wotd_flora_and_fauna.44 # Siberian Tiger
+		1 = wotd_flora_and_fauna.47 # Takahe
+		1 = wotd_flora_and_fauna.49 # Californian Condor
+		1 = wotd_flora_and_fauna.51 # Southern Great Whale
 
 		chance_to_happen = 2
 		chance_of_no_event = {
 			value = 10
+		}
+	}
+}
+
+# Ownership / colonial flora events (country scope)
+wotd_flora_country_monthly = {
+	random_events = {
+		1 = wotd_flora_and_fauna.38 # Kinkajou
+		1 = wotd_flora_and_fauna.42 # Auroch
+		1 = wotd_flora_and_fauna.43 # Cuban Solenodon
+		1 = wotd_flora_and_fauna.45 # Whooping Cranes
+		1 = wotd_flora_and_fauna.46 # Baiji
+		1 = wotd_flora_and_fauna.48 # Timber Rattlesnake
+		1 = wotd_flora_and_fauna.50 # Spix's Macaw
+
+		chance_to_happen = 1
+		chance_of_no_event = {
+			value = 40
 		}
 	}
 }

@@ -1,0 +1,13 @@
+﻿namespace = errorfixer_variable
+
+errorfixer_variable.1 = {
+	hidden = yes
+	
+	title = johan.1.title
+	desc = johan.1.desc
+	
+	orphan = yes
+	immediate = {
+		fix_variable_error = { ERROR = wotd_peril_delta }
+	}
+}

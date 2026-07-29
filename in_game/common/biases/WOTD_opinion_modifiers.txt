@@ -28,3 +28,18 @@ wotd_attended_red_panda_wedding = {
 	yearly_decay = 1
 }
 
+wotd_mocked_cameleopard = {
+	value = -50
+	yearly_decay = 2
+}
+
+wotd_ethiopian_cameleopard_gift = {
+	value = 50
+	yearly_decay = 1
+}
+
+wotd_origami_cranes_gift = {
+	value = 40
+	yearly_decay = 1
+}
+
