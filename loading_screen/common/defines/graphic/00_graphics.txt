@@ -1,8 +1,0 @@
-﻿# 3D unit slide speed is NOT a define in EU5 — use Tweaker (console: tweak).
-# Full saved settings + persistence steps: tools/wotd_slow_unit_tweaks.txt
-# Key tweaks: MinimumMoveSpeedEu5Mode=0, MinimumPlaybackrate=0.05, EU5MovementMode=on
-# Persist via Tweaker "Take snapshot" -> name wotd_slow_units (see tools file).
-
-NGraphics = {
-	ARROW_MOVEMENT_SPEED = 0.05
-}

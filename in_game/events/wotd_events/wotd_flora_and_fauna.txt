@@ -101,19 +101,25 @@ wotd_flora_and_fauna.2 = {
 			is_alive = yes
 		}
 		
-		owner = { NOT = { has_variable = wotd_discovered_stellar_sea_cow  }}
+		owner = { NOT = { has_variable = wotd_discovered_stellar_sea_cow } }
 		location = {
-			area = area:labrador_sea_area
-			area = area:western_greenland_sea_zones_area
-			area = area:hudson_bay_sea_zones_area
-			area = area:alaska_sea_zones_area
+			OR = {
+				area = area:labrador_sea_area
+				area = area:western_greenland_sea_zones_area
+				area = area:hudson_bay_sea_zones_area
+				area = area:alaska_sea_zones_area
+			}
 		}
 	}
 
 	immediate = {
 		leader = { save_scope_as = explorer }
-		owner = { save_scope_as = target_root_country }
-		scope:target_root_country = { random_exploration_from_country = { owner = { random_neighbor_country = { save_scope_as = buyer } } } }
+		owner = {
+			save_scope_as = target_root_country
+			random_neighbor_country = {
+				save_scope_as = buyer
+			}
+		}
 	}
 
 	option = { # Continue exploring
@@ -141,6 +147,9 @@ wotd_flora_and_fauna.2 = {
 	}
 	option = { # Sell the skeleton to a foreign court
 		name = wotd_flora_and_fauna.2.c
+		trigger = {
+			exists = scope:buyer
+		}
 		scope:buyer = {
 			add_gold = -10
 			add_country_modifier = { modifier = wotd_mermaid_skeleton_modifier years = 2 }
@@ -185,14 +194,13 @@ wotd_flora_and_fauna.3 = {
 
 	immediate = {
 		leader = { save_scope_as = explorer }
-		scope:launch_location = { save_scope_as = launch_location_test }
 	}
 
 	option = {
 		name = wotd_flora_and_fauna.3.a
-		# owner = {
-		# 	add_country_modifier = { modifier = wotd_salamander_medicine_modifier years = 3 }
-		# }
+		owner = {
+			add_country_modifier = { modifier = wotd_salamander_medicine_modifier years = 3 }
+		}
 		change_exploration_progress = {
 			value = exploration_time
 			multiply = -0.03
@@ -200,16 +208,16 @@ wotd_flora_and_fauna.3 = {
 	}
 	option = {
 		name = wotd_flora_and_fauna.3.b
-		# owner = {
-		# 	add_country_modifier = { modifier = wotd_salamander_festival_modifier years = 5 }
-		# }
+		owner = {
+			add_country_modifier = { modifier = wotd_salamander_festival_modifier years = 5 }
+		}
 	}
 	option = {
 		name = wotd_flora_and_fauna.3.c
-		# owner = {
-		# 	add_country_modifier = { modifier = wotd_royal_salamander_modifier years = 10 }
-		# }
-		#owner = { add_gold = -5 }
+		owner = {
+			add_gold = -5
+			add_country_modifier = { modifier = wotd_royal_salamander_modifier years = 10 }
+		}
 	}
 	after = { 
 		owner = { set_variable = wotd_discovered_giant_salamander }
@@ -392,18 +400,19 @@ wotd_flora_and_fauna.5 = {
 	}
 	after = {
 		owner = { save_scope_as = discovery_country }
-		every_country = {
-			limit = {
-				is_ai = no
-				NOT = { has_global_variable = wotd_discovered_dodo }
-			}
-			trigger_event_silently = { 
-				id = wotd_flora_and_fauna.11
-				years = { 100 200}
-				#days = 30
+		if = {
+			limit = { NOT = { has_global_variable = wotd_discovered_dodo } }
+			set_global_variable = wotd_discovered_dodo
+			every_country = {
+				limit = {
+					is_ai = no
+				}
+				trigger_event_silently = {
+					id = wotd_flora_and_fauna.11
+					years = { 100 200 }
+				}
 			}
 		}
-		set_global_variable = wotd_discovered_dodo
 	}
 }
 
@@ -545,10 +554,10 @@ wotd_flora_and_fauna.11 = {
 	option = {
 		name = wotd_flora_and_fauna.11.a
 		province_definition:mascarene_islands_province = {
-			every_province_in_province_definition = {
-				add_province_modifier = {
-    				modifier = wotd_dodo_extinct_modifier
-    				years = -1
+			every_location_in_province_definition = {
+				add_location_modifier = {
+					modifier = wotd_dodo_extinct_modifier
+					years = -1
 				}
 			}
 		}
@@ -586,30 +595,35 @@ wotd_flora_and_fauna.12 = {
 
 	option = {
 		name = wotd_flora_and_fauna.12.a
-		scope:target_root_country = { add_gold = -500 }
-		area:goringhaikona_area = {
-			every_province_definition_in_area = {
-				scope:target_root_country = {
-					add_colonial_claim = {
-						province_definition = prev
-						reason = wotd_flora_and_fauna.12.a.claim.tt
-						category = same_religion
+		trigger = {
+			owner = { gold >= 500 }
+			area:goringhaikona_area = {
+				any_province_definition_in_area = {
+					any_location_in_province_definition = {
+						is_coastal = yes
+						has_owner = no
 					}
 				}
 			}
+		}
+		scope:target_root_country = { add_gold = -500 }
+		area:goringhaikona_area = {
 			random_province_definition_in_area = {
 				limit = {
-					any_location_in_province_definition = { is_coastal = yes }
+					any_location_in_province_definition = {
+						is_coastal = yes
+						has_owner = no
+					}
 				}
 				scope:target_root_country = {
-					random_province = {
-						save_scope_as = origin
-					}
 					create_colonial_charter = {
 						target = prev
 					}
 				}
 			}
+		}
+		ai_chance = {
+			base = 10
 		}
 	}
 
@@ -687,7 +701,7 @@ wotd_flora_and_fauna.13 = {
 			value = exploration_time
 			multiply = 0.02
 		}
-		scope:tribal_nation = {	add_opinion = { target = owner modifier = angry_natives } }
+		scope:tribal_nation = { add_opinion = { target = ROOT.owner modifier = angry_natives } }
 	}
 
 	option = {
@@ -704,13 +718,10 @@ wotd_flora_and_fauna.13 = {
 				birth_location = location:breda
 				estate = estate_type:burghers_estate
 				adm = { 50 70 }
-				artist_skill = 0.90
 				culture = culture:low_franconian
-				
 				artist_skill = { 0.7 0.85 }
 				artist = scientist
 				save_scope_as = target_character
-				create_in_limbo = yes
 			}
 		}
 	}
@@ -723,11 +734,11 @@ wotd_flora_and_fauna.13 = {
 						save_scope_as = tribal_nation
 					}
 				}
-				scope:tribal_nation = {	add_opinion = { target = owner modifier = angry_natives } }
+				scope:tribal_nation = { add_opinion = { target = ROOT.owner modifier = angry_natives } }
 			}
 			50 = {
 				change_exploration_progress = {
-					value = exploration_progress
+					value = exploration_time
 					multiply = 0.15
 				}
 				scope:explorer = {
@@ -740,7 +751,7 @@ wotd_flora_and_fauna.13 = {
 			}
 			10 = {
 				change_exploration_progress = {
-					value = exploration_progress
+					value = exploration_time
 					multiply = -0.35
 				}
 				random_list = {
@@ -914,19 +925,16 @@ wotd_flora_and_fauna.18 = {
 
 	immediate = {
 		leader = { save_scope_as = explorer }
-
 		owner = {
+			save_scope_as = discovery_country
 			create_character = {
-				age = {20 30}
+				age = { 20 30 }
 				random_estate_type_trigger = {
-					root = { estate_type_allowed_in_cabinet = {	estate_type = prev } }
+					scope:discovery_country = { estate_type_allowed_in_cabinet = { estate_type = prev } }
 				}
 				trait_category = explorer
 				create_in_limbo = yes
 				save_scope_as = explorer_character
-			}
-			scope:explorer_character = {
-				move_country = root
 			}
 		}
 		location.area = {
@@ -937,6 +945,10 @@ wotd_flora_and_fauna.18 = {
 	option = {
 		name = wotd_flora_and_fauna.18.a
 		# Time for a change in management. Who's with me? (Conquistador dies, new one is up for employ)
+
+		scope:explorer_character = {
+			move_country = scope:discovery_country
+		}
 
 		leader = {
 			kill_character = {
@@ -950,12 +962,16 @@ wotd_flora_and_fauna.18 = {
 			CHANGE = wotd_peril_small_value
 		}
 
-		owner = { 
+		owner = {
 			change_explorer = { area = scope:area_of_exploration character = scope:explorer_character }
 		}
 	}
 	option = {
 		name = wotd_flora_and_fauna.18.b
+
+		hidden_effect = {
+			kill_character_silently = scope:explorer_character
+		}
 
 		increase_peril_effect = {
 			CHANGE = wotd_peril_large_value
@@ -1075,11 +1091,8 @@ wotd_flora_and_fauna.21 = {
 			is_alive = yes
 		}
 		owner = { NOT = { has_variable = wotd_discovered_thylacine } }
-		
+
 		location = {
-			province_definition = province_definition:tasmania_province
-		}
-		leader.location = {
 			province_definition = province_definition:tasmania_province
 		}
 		area = { is_area_sea = no }
@@ -1135,13 +1148,13 @@ wotd_flora_and_fauna.21 = {
 				5 = { 
 					change_raw_material = goods:goods_gold
 				}
-				10 = { 
-					change_raw_material = goods:copper 
-					owner = { add_gold = 50 }
+				10 = {
+					change_raw_material = goods:copper
+					ROOT.owner = { add_gold = 50 }
 				}
-				15 = { 
-					change_raw_material = goods:iron 
-					owner = { add_gold = 25 }
+				15 = {
+					change_raw_material = goods:iron
+					ROOT.owner = { add_gold = 25 }
 				}
 				80 = { 
 				}
@@ -1180,7 +1193,6 @@ wotd_flora_and_fauna.22 = {
 			is_alive = yes
 		}
 		current_date < 1450.1.1
-		owner = { NOT = { has_variable = wotd_discovered_moa } }
 		location = {
 			region = region:new_zealand_region
 		}
@@ -1229,7 +1241,6 @@ wotd_flora_and_fauna.23 = {
 			is_alive = yes
 		}
 		current_date < 1450.1.1
-		owner = { NOT = { has_variable = wotd_discovered_moa } }
 		location = {
 			region = region:new_zealand_region
 		}
@@ -1363,8 +1374,15 @@ wotd_flora_and_fauna.24 = {
 	option = {
 		name = wotd_flora_and_fauna.24.b
 		# Our friends in Europe might appreciate these gifts
-		
-		scope:discovery_country = { 
+		trigger = {
+			scope:discovery_country = {
+				any_neighbor_country = {
+					capital ?= { continent = continent:europe }
+				}
+			}
+		}
+
+		scope:discovery_country = {
 			random_neighbor_country = {
 				limit = {
 					capital ?= { continent = continent:europe }
@@ -1398,15 +1416,18 @@ wotd_flora_and_fauna.25 = {
 		leader ?= {
 			is_alive = yes
 		}
-		owner = { 
+		owner = {
 			NOT = { has_variable = wotd_discovered_beaver }
-			capital ?= { 
-				region = region:scandinavian_region
-				region = region:north_atlantic_islands_region
-				region = region:north_german_region
-				region = region:great_britain_region
-				region = region:ireland_region
-				region = region:iberia_region	
+			NOT = { has_variable = wotd_discovered_new_world_beaver }
+			capital ?= {
+				OR = {
+					region = region:scandinavian_region
+					region = region:north_atlantic_islands_region
+					region = region:north_german_region
+					region = region:great_britain_region
+					region = region:ireland_region
+					region = region:iberia_region
+				}
 			}
 		}
 		location = {
@@ -1419,7 +1440,6 @@ wotd_flora_and_fauna.25 = {
 			}
 		}
 		area = { is_area_sea = no }
-		NOT = { has_variable = wotd_discovered_new_world_beaver }
 	}
 
 	immediate = {
@@ -1429,10 +1449,11 @@ wotd_flora_and_fauna.25 = {
 
 	option = {
 		name = wotd_flora_and_fauna.25.a
-		trigger_event_silently = {
-			id = wotd_flora_and_fauna.26
-			#years = { 1 5}
-			days = 1
+		owner = {
+			trigger_event_silently = {
+				id = wotd_flora_and_fauna.26
+				years = { 1 5 }
+			}
 		}
 		custom_tooltip = wotd_beaver_comforting.tt
 		decrease_peril_effect = {
@@ -1440,14 +1461,14 @@ wotd_flora_and_fauna.25 = {
 		}
 	}
 
-	after = { 
+	after = {
 		owner = { set_variable = wotd_discovered_new_world_beaver }
 	}
 }
 
 # Event 26: Beaver Bollocks
 wotd_flora_and_fauna.26 = {
-	type = exploration_event
+	type = country_event
 	outcome = neutral
 	title = wotd_flora_and_fauna.26.title
 	desc = wotd_flora_and_fauna.26.desc
@@ -1455,73 +1476,57 @@ wotd_flora_and_fauna.26 = {
 	image = "gfx/interface/illustrations/event/backgrounds/wotd/beaver.dds"
 	#historical_info = earthquake_events.1001.historical_info
 	trigger = {
-		exploration_progress > 0.05
-		leader ?= {
-			is_alive = yes
-		}
-		owner = { 
-			NOT = { has_variable = wotd_discovered_beaver }
-			capital ?= { 
+		NOT = { has_variable = wotd_discovered_beaver }
+		capital ?= {
+			OR = {
 				region = region:scandinavian_region
 				region = region:north_atlantic_islands_region
 				region = region:north_german_region
 				region = region:great_britain_region
 				region = region:ireland_region
-				region = region:iberia_region	
-			}
-			any_owned_location = {
-				has_institution = institution:renaissance
+				region = region:iberia_region
 			}
 		}
-		location = {
-			OR = {
-				region = region:canada_region
-				region = region:alaska_region
-				region = region:great_plains_region
-				region = region:east_coast_region
-				region = region:west_coast_region
-			}
+		any_owned_location = {
+			has_institution = institution:renaissance
 		}
-		area = { is_area_sea = no }
 	}
 
 	on_trigger_fail = {
-		trigger_event_silently = {
-			id = wotd_flora_and_fauna.26
-			years = { 5 20 }
+		if = {
+			limit = { NOT = { has_variable = wotd_discovered_beaver } }
+			trigger_event_silently = {
+				id = wotd_flora_and_fauna.26
+				years = { 5 20 }
+			}
 		}
 	}
 
 	immediate = {
-		leader = { save_scope_as = explorer }
-		owner = { save_scope_as = discovery_country }
+		save_scope_as = discovery_country
 	}
 
 	option = {
 		name = wotd_flora_and_fauna.26.a
 		# "Reintroduce beavers to our waterways."
-		owner = {
-			add_country_modifier = {
-				modifier = wotd_beaver_reintroduction_modifier
-				years = 10
-			}
+		add_country_modifier = {
+			modifier = wotd_beaver_reintroduction_modifier
+			years = 10
 		}
 	}
 
 	option = {
 		name = wotd_flora_and_fauna.26.b
-		high_reward_option = yes     
+		high_reward_option = yes
 		# Pliny the Elder you say?
-		owner = {
-			add_country_modifier = { 
-				modifier = wotd_focusing_on_the_classics_modifier 
-				years = 3 
-			}
+		add_country_modifier = {
+			modifier = wotd_focusing_on_the_classics_modifier
+			years = 3
 		}
 	}
 
-	after = { 
-		owner = { set_variable = wotd_discovered_beaver }
+	after = {
+		set_variable = wotd_discovered_beaver
 	}
 }
 
@@ -1679,7 +1684,8 @@ wotd_flora_and_fauna.29 = {
 					triggered_desc = {
 						trigger = {
 							OR = {
-								owner = c:CHI_Ming
+								owner = c:MNG
+								owner = c:CHI
 								owner = c:WLS
 								owner = c:CTW
 								owner = c:CHE
@@ -1689,7 +1695,7 @@ wotd_flora_and_fauna.29 = {
 								owner = c:CXI
 								owner = c:CGU
 								owner = c:CSO
-							}	
+							}
 						}
 						desc = wotd_flora_and_fauna.29.a.dragon_coa
 					}
@@ -1703,7 +1709,8 @@ wotd_flora_and_fauna.29 = {
 		if = {
 			limit = {
 				OR = {
-					owner = c:CHI_Ming
+					owner = c:MNG
+					owner = c:CHI
 					owner = c:WLS
 					owner = c:CTW
 					owner = c:CHE
@@ -1717,11 +1724,17 @@ wotd_flora_and_fauna.29 = {
 			}
 			area:lesser_sunda_area = {
 				random_province_in_area = {
-					owner ?= {
+					limit = {
+						has_owner = yes
+						owner != scope:discovery_country
+					}
+					owner = {
 						save_scope_as = target_country
 					}
+					every_location_in_province = {
+						discover_location = scope:discovery_country
+					}
 					scope:discovery_country = {
-						discover_location = root
 						add_casus_belli = {
 							target = scope:target_country
 							type = casus_belli:cb_conquer_province
@@ -1841,8 +1854,8 @@ wotd_flora_and_fauna.31 = {
 					is_female = no
 					is_heir = no
 					OR = {
-						father ?= root.consort
-						mother ?= root.consort
+						father ?= root.owner.consort
+						mother ?= root.owner.consort
 					}
 				}
 			}
@@ -1856,11 +1869,11 @@ wotd_flora_and_fauna.31 = {
 			}
 			consort = {
 				is_alive = yes
-				num_of_children > 0 
+				num_of_children > 0
 				any_child = {
 					OR = {
-						father ?= root.ruler
-						mother ?= root.ruler
+						father ?= root.owner.ruler
+						mother ?= root.owner.ruler
 					}
 					is_alive = yes
 				}
@@ -1883,8 +1896,8 @@ wotd_flora_and_fauna.31 = {
 						is_female = no
 						is_heir = no
 						OR = {
-							father ?= root.ruler
-							mother ?= root.ruler
+							father ?= root.owner.consort
+							mother ?= root.owner.consort
 						}
 					}
 					save_scope_as = proposed_child

@@ -24,6 +24,36 @@ wotd_sea_whale_meat_modifier = {
 	exploration_maintenance_efficiency = 0.2
 }
 
+wotd_salamander_medicine_modifier = {
+	game_data = {
+		category = country
+		decaying = yes
+	}
+
+	monthly_gold_income = 0.5
+	global_monthly_food_modifier = 0.02
+}
+
+wotd_salamander_festival_modifier = {
+	game_data = {
+		category = country
+		decaying = yes
+	}
+
+	global_production_efficiency = 0.05
+	monthly_prestige = 0.02
+}
+
+wotd_royal_salamander_modifier = {
+	game_data = {
+		category = country
+		decaying = yes
+	}
+
+	monthly_prestige = 0.05
+	rural_migration_attraction = 0.25
+}
+
 wotd_exotic_menagerie_modifier = {
 	game_data = {
 		category = country
@@ -73,7 +103,6 @@ wotd_ocelot_companion_modifier = {
 		category = character
 		decaying = yes
 	}
-	artist_salary_modifier = 0.5
 	artist_salary_modifier_on_character = 0.5
 	work_of_art_quality_modifier = 0.55
 	artist_monthly_start_chance = 0.25
@@ -182,7 +211,7 @@ wotd_auroch_game_reserve = {
 		category = location
 	}
 	local_monthly_food_modifier = 0.15
-	tax_income_efficiency = small_tax_income_efficiency_bonus
+	local_production_efficiency = 0.05
 }
 
 wotd_solenodon_pest_control = {
@@ -217,7 +246,7 @@ wotd_takahe_harsh_winter = {
 		decaying = yes
 	}
 	local_monthly_food_modifier = -0.35
-	tax_income_efficiency = small_tax_income_efficiency_penalty
+	local_production_efficiency = -0.1
 }
 
 wotd_dont_tread_on_me = {
@@ -271,17 +300,4 @@ wotd_southern_whale_oil_modifier = {
 	}
 	monthly_gold_income = 1.5
 	exploration_maintenance_efficiency = 0.15
-}
-
-#### DEBUG UNDER HERE ####
-
-ubercheating_modifier = {
-	game_data = {
-		category = country
-	}
-
-	colonial_range_modifier = 1000
-	colonial_range = 9000
-	diplomatic_range = 9000
-	naval_range = 9000
 }

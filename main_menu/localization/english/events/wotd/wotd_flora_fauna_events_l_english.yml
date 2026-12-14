@@ -6,7 +6,7 @@
  wotd_flora_and_fauna.1.b: "Catch it! We can trade it for favors with the natives."
  wotd_flora_and_fauna.1.c: "Make him our Ship’s Parrot! Hope it behaves."
  wotd_gifted_kakapo: "Gifted Kakapo"
- wotd_gifted_kakapo_desc: "[discovery_country.GetName] has gifted a gifted Kakapo to [target_country.GetName] as a diplomatic gesture." 
+ wotd_gifted_kakapo_desc: "A rare Kakapo was gifted as a diplomatic gesture." 
  STATIC_MODIFIER_NAME_wotd_pet_parrot_kakapo: "Pet Parrot Kakapo"
  STATIC_MODIFIER_DESC_wotd_pet_parrot_kakapo: "You have taken a Kakapo as your own personal Parrot"
 
@@ -23,11 +23,17 @@
 
  wotd_flora_and_fauna.3.title: "Man-Sized Salamanders"
  wotd_flora_and_fauna.3.desc: "Giant Salamanders, known to the Japanese as 'Oshanshouo' or 'Giant Pepperfish', inhabit the clear creeks and rivers within our dominion. They are often called the 'Crying Children of the Mountain' for the strange, childlike cries they make at night. When threatened, they release a strong peppery scent that carries even through the water. Revered for their longevity, they bear the marks of age, their bodies covered in deep folds and wrinkles.\n\nIn Japanese folklore, the Kappa, a mischievous yokai spirit, is said to have been inspired by this creature. Yet unlike its mythological namesake, it does not seek to drag the unwary beneath the water, and our children have nothing to fear."
- wotd_flora_and_fauna.3.desc.european: ""Giant Salamanders, known to the local tribes as 'Oshanshouo' or 'Giant Pepperfish', inhabit the clear creeks and rivers of these distant lands. The natives call them the 'Crying Children of the Mountain' for the strange, childlike cries they make at night. When threatened, they release a strong peppery scent that carries even through the water.\n\nOur expedition's naturalist notes their remarkable longevity and the deep folds and wrinkles that mark their ancient bodies. Local folklore speaks of water spirits called Kappa, mischievous beings said to resemble these very creatures, though unlike the tales suggest, these salamanders pose no threat to man.""
+ wotd_flora_and_fauna.3.desc.european: "Giant Salamanders, known to the local tribes as 'Oshanshouo' or 'Giant Pepperfish', inhabit the clear creeks and rivers of these distant lands. The natives call them the 'Crying Children of the Mountain' for the strange, childlike cries they make at night. When threatened, they release a strong peppery scent that carries even through the water.\n\nOur expedition's naturalist notes their remarkable longevity and the deep folds and wrinkles that mark their ancient bodies. Local folklore speaks of water spirits called Kappa, mischievous beings said to resemble these very creatures, though unlike the tales suggest, these salamanders pose no threat to man."
 
  wotd_flora_and_fauna.3.a: "Harvest them for their medicinal value."
  wotd_flora_and_fauna.3.b: "Hold a small gathering to celebrate the Salamanders"
  wotd_flora_and_fauna.3.c: "Preserve one specimen and send it to our court"
+ STATIC_MODIFIER_NAME_wotd_salamander_medicine_modifier: "Giant Salamander Remedies"
+ STATIC_MODIFIER_DESC_wotd_salamander_medicine_modifier: "Prized in apothecaries for their purported restorative properties, giant salamanders have brought steady revenue to local traders."
+ STATIC_MODIFIER_NAME_wotd_salamander_festival_modifier: "Salamander Festival"
+ STATIC_MODIFIER_DESC_wotd_salamander_festival_modifier: "Seasonal gatherings honoring the 'Giant Pepperfish' have invigorated local crafts and community life."
+ STATIC_MODIFIER_NAME_wotd_royal_salamander_modifier: "Royal Court Hellbender"
+ STATIC_MODIFIER_DESC_wotd_royal_salamander_modifier: "A living giant salamander kept in the royal gardens draws scholars and curious visitors from afar."
 
  wotd_flora_and_fauna.4.title: "A Rising Storm"
  wotd_flora_and_fauna.4.desc: "Dark clouds gather across the horizon, their shadows swallowing the sea ahead. The wind howls, and waves crash violently against the hull as the crew scrambles to secure the rigging. Our charts show no nearby ports, and the nearest known coast lies far beyond sight.\n\nWith thunder rolling closer, [explorer.GetName] must decide our course before the storm breaks."
@@ -82,7 +88,7 @@
 
 
  wotd_flora_and_fauna.12.title: "Swimming Jackasses"
-wotd_flora_and_fauna.12.desc: "While navigating the waters near [ROOT.GetExploration.GetLocation.GetName], we have been plagued by a most peculiar sound: a constant, guttural braying echoing from the surf. The culprits are flightless, nervous creatures that bob in the wake, hunting alongside the dolphins. Their grating, donkey-like cries have driven the crew to madness, earning them the derisive moniker 'jackass birds.'\n\nYet, they are useful. The birds are far too timid to defend their nests, allowing the men to harvest their eggs without a moment’s resistance. [explorer.GetName] watches a sailor return with a full basket, 'If they insist on braying like donkeys,' he muses, 'I suppose they can at least provide the breakfast.'"
+ wotd_flora_and_fauna.12.desc: "While navigating the waters near [ROOT.GetExploration.GetLocation.GetName], we have been plagued by a most peculiar sound: a constant, guttural braying echoing from the surf. The culprits are flightless, nervous creatures that bob in the wake, hunting alongside the dolphins. Their grating, donkey-like cries have driven the crew to madness, earning them the derisive moniker 'jackass birds.'\n\nYet, they are useful. The birds are far too timid to defend their nests, allowing the men to harvest their eggs without a moment’s resistance. [explorer.GetName] watches a sailor return with a full basket, 'If they insist on braying like donkeys,' he muses, 'I suppose they can at least provide the breakfast.'"
  wotd_flora_and_fauna.12.a: "Claim the islands." 
  wotd_flora_and_fauna.12.a.claim.tt: "Claimed due to the presence of the penguins."
  wotd_flora_and_fauna.12.b: "Take some back to our court, the children will like them." 
@@ -108,25 +114,25 @@ wotd_flora_and_fauna.12.desc: "While navigating the waters near [ROOT.GetExplora
  STATIC_MODIFIER_DESC_wotd_disgusted_explorer_modifier: "The explorer has become increasingly disillusioned with the expedition, particularly after the failed attempts to cook the Hoatzin. Their morale is low, and they are less effective in their duties."
 
  wotd_flora_and_fauna.17.title: "A Painter’s Passing Fancy?"
- wotd_flora_and_fauna.17.desc: "For years, one of our court painters, [painter_artist.GetName], begged to join the explorer [explorer.GetName] in [ROOT.GetExploration.GetName], funded by the crown, to improve his craft. Known for his adventurous, some might say reckless, spirit, we finally allowed it - if only to silence his pleas. In the jungles, he found a creature that seized his imagination. His journal reads:\n\n#italic 'Look at his little spots, those tufted ears. The pattern of stripes and smudges seems painted in haste as he ran. The locals and our men alike adore the creatures. One even ate from my hand! The captain forbids it, but I cannot resist. I have named him Babou.' #!\n\n[painter_artist.GetFirstNameForEditbox] was later caught trying to bring Babou aboard. The captain demands the creature be left behind, or sold."
+ wotd_flora_and_fauna.17.desc: "For years, one of our court painters, [painter_artist.GetName], begged to join the explorer [explorer.GetName] in [ROOT.GetExploration.GetName], funded by the crown, to improve his craft. Known for his adventurous, some might say reckless, spirit, we finally allowed it - if only to silence his pleas. In the jungles, he found a creature that seized his imagination. His journal reads:\n\n#italic 'Look at his little spots, those tufted ears. The pattern of stripes and smudges seems painted in haste as he ran. The locals and our men alike adore the creatures. One even ate from my hand! The captain forbids it, but I cannot resist. I have named him Babou.' #!\n\n[painter_artist.GetFirstNameWithNoTooltip] was later caught trying to bring Babou aboard. The captain demands the creature be left behind, or sold."
  wotd_flora_and_fauna.17.a: "Allow Babou, the Ocelot, to return home with the painter."
  wotd_flora_and_fauna.17.b: "Sell it off. Captain’s orders."
 
  wotd_flora_and_fauna.18.title: "Thieving Tamarins"
- wotd_flora_and_fauna.18.desc: "Furious over dwindling supplies, [explorer.GetName] spent days aggressively tossing the camp and subjecting the crew to harsh, sleepless interrogations, convinced a mutinous thief was among them.\n\nAn orange shimmer among the crates first gave the truth away. A sentry rushed to catch the suspect, only to trip and fall before a pack of brilliant, golden-maned monkeys happily plundering our dried fruit.\n\nWhile highly entertaining for the men, the brazen beasts returning during dinner in full view of the company was a complete humiliation for our leadership.\n\n'Well... ah,' [explorer.GetFirstNameForEditbox] stammers, offering a weak, sweating smile to the silent, staring crew. 'A minor... misunderstanding, yes?'"
+ wotd_flora_and_fauna.18.desc: "Furious over dwindling supplies, [explorer.GetName] spent days aggressively tossing the camp and subjecting the crew to harsh, sleepless interrogations, convinced a mutinous thief was among them.\n\nAn orange shimmer among the crates first gave the truth away. A sentry rushed to catch the suspect, only to trip and fall before a pack of brilliant, golden-maned monkeys happily plundering our dried fruit.\n\nWhile highly entertaining for the men, the brazen beasts returning during dinner in full view of the company was a complete humiliation for our leadership.\n\n'Well... ah,' [explorer.GetFirstNameWithNoTooltip] stammers, offering a weak, sweating smile to the silent, staring crew. 'A minor... misunderstanding, yes?'"
  wotd_flora_and_fauna.18.a: "#italic 'It's time for a change in management! Who is with me?!' #!"
  DEATH_REASON_crew_mutiny: "[CHARACTER.GetHeSheFormal|U] was killed during a mutiny led by his crew"
  DEATH_REASON_crew_mutiny_killer: "[CHARACTER.GetHeSheFormal|U] fell victim to a mutiny carried out by [SCOPE.sCharacter('killer').GetName] and the rest of the crew."
- wotd_flora_and_fauna.18.b: "[explorer.GetFirstNameForEditbox]'s command is not to be questioned!"
+ wotd_flora_and_fauna.18.b: "[explorer.GetFirstNameWithNoTooltip]'s command is not to be questioned!"
 
  wotd_flora_and_fauna.19.title: "An Etymological Mistake or Farce"
- wotd_flora_and_fauna.19.desc: "While on the Australian coast, [explorer.GetName] sent the crew to shoot pigeons for the sick on board. When the crew returned, they reported seeing an animal about the size of a greyhound, mouse grey, and quick on its feet. A few days later [explorer.GetFirstNameForEditbox] saw the animals as well, sending our naturalist ashore with four companions for an excursion, documenting in a letter the following: \n\n“After marching many miles, we came across four of the same animals. Two of them chased by the my greyhounds. The animals escaped with long, quick leaps into the thick, tall grass and vanished. They do not move on four legs, they hop on their hind legs like jumping mice. When we asked the locals what these creatures were called, they responded back with only one word..."\n #tooltip_label "Kangaroo" #!."
+ wotd_flora_and_fauna.19.desc: "While on the Australian coast, [explorer.GetName] sent the crew to shoot pigeons for the sick on board. When the crew returned, they reported seeing an animal about the size of a greyhound, mouse grey, and quick on its feet. A few days later [explorer.GetFirstNameWithNoTooltip] saw the animals as well, sending our naturalist ashore with four companions for an excursion, documenting in a letter the following: \n\n“After marching many miles, we came across four of the same animals. Two of them chased by my greyhounds. The animals escaped with long, quick leaps into the thick, tall grass and vanished. They do not move on four legs, they hop on their hind legs like jumping mice. When we asked the locals what these creatures were called, they responded back with only one word...”\n #tooltip_label 'Kangaroo' #!."
  wotd_flora_and_fauna.19.a: "Challenge the crew to catch one for sport."
  wotd_kangaroo_chase_success_tt: "#italic After a long and exhausting chase, the crew manages to corner and capture a Joey....for a time.#!"
  wotd_kangaroo_chase_fail_tt: "#italic Despite their best efforts, the crew fails to catch a Joey, and the kangaroos hop away into the distance....was worth a shot#!"
 
  wotd_flora_and_fauna.20.title: "Squawking Echoes" 
- wotd_flora_and_fauna.20.desc: "Bright-green parrots with white-ringed eyes, #Italic the Higuaca#!, filled the canopy as the exploration approached a cove in [ROOT.GetExploration.GetLocation.GetName]. As the boats touched shore, [explorer.GetName] directed the men to unload supplies, planning to spend a few days on the island before heading back out to sea. \n\nA parrot swooped down to a low branch, listening closely. “Careful with that crate, it’s worth a thousand pieces of eight!” [explorer.GetFirstNameForEditbox] said with a grin. #T “Pieces of eight! Pieces of eight!”#! the parrot above them shrieked, startling several crew members. One dropped his hammer; another stumbled back in shock. “These birds can talk?”"
+ wotd_flora_and_fauna.20.desc: "Bright-green parrots with white-ringed eyes, #Italic the Higuaca#!, filled the canopy as the exploration approached a cove in [ROOT.GetExploration.GetLocation.GetName]. As the boats touched shore, [explorer.GetName] directed the men to unload supplies, planning to spend a few days on the island before heading back out to sea. \n\nA parrot swooped down to a low branch, listening closely. “Careful with that crate, it’s worth a thousand pieces of eight!” [explorer.GetFirstNameWithNoTooltip] said with a grin. #T “Pieces of eight! Pieces of eight!”#! the parrot above them shrieked, startling several crew members. One dropped his hammer; another stumbled back in shock. “These birds can talk?”"
  wotd_flora_and_fauna.20.a: "Speaks clearer than Louis! You're hired, bird!"
  STATIC_MODIFIER_NAME_wotd_parrot_companion_modifier: "Parrot Companion"
  STATIC_MODIFIER_DESC_wotd_parrot_companion_modifier: "Echoing the calls of command, this parrot has become a trusted companion on our explorations."
@@ -153,8 +159,8 @@ wotd_flora_and_fauna.12.desc: "While navigating the waters near [ROOT.GetExplora
  wotd_flora_and_fauna.23.b: "Attempt to drive the eagle away and save the Moa"
  STATIC_MODIFIER_NAME_wotd_moa_science_modifier: "Moa Field Observations"
  STATIC_MODIFIER_DESC_wotd_moa_science_modifier: "Careful observation of the Moa and its interactions with predators has given our court new practical knowledge about the creature's habits and the conditions of the inland regions."
- wotd_moa_hunt_success_desc: "[explorer.GetName] intervines in the hunt, successfully driving away the Haast eagle and saving the Moa."
- wotd_moa_hunt_fail_desc: "[explorer.GetName] intervines, altough the Haast eagle succeeds in its hunt, killing the Moa, and injuring [explorer.GetName] in the process."
+ wotd_moa_hunt_success_desc: "[explorer.GetName] intervenes in the hunt, successfully driving away the Haast eagle and saving the Moa."
+ wotd_moa_hunt_fail_desc: "[explorer.GetName] intervenes, although the Haast eagle succeeds in its hunt, killing the Moa, and injuring [explorer.GetName] in the process."
 
  brave_explorer: "Brave Explorer"
  desc_brave_explorer: "This explorer is renowned for their fearless spirit and adventurous nature, often venturing into uncharted territories and facing dangers head-on."
@@ -165,7 +171,7 @@ wotd_flora_and_fauna.12.desc: "While navigating the waters near [ROOT.GetExplora
  wotd_flora_and_fauna.24.a: "Cash in on East-Asian sentiments."
  wotd_flora_and_fauna.24.b: "Our friends in Europe might appreciate these gifts."
  wotd_gifted_borneo_pygmy_elephant: "Gifted Borneo Pygmy Elephant"
- wotd_gifted_borneo_pygmy_elephant_desc: "[discovery_country.GetName] has gifted a gifted Borneo Pygmy Elephant to [target_country.GetName] as a diplomatic gesture."
+ wotd_gifted_borneo_pygmy_elephant_desc: "A gentle Borneo Pygmy Elephant was gifted as a diplomatic gesture."
 
  wotd_flora_and_fauna.25.title: "The New World Beaver"
  wotd_flora_and_fauna.25.desc: "While navigating the rivers of the New World, [explorer.GetName] spotted a curious sight: a large, industrious rodent busy constructing a dam. He had assumed beavers were simply an old diminishing creature of the European waterways, yet here they were, thriving in the American forests.\n\nObserving closely, [explorer.GetFirstNameWithNoTooltip] noted the differences. The American beaver was larger, with a broader tail and darker, thicker fur, and its lodges were built with an ever impressive skill, spanning entire riverbanks. Reshaping in the process the landscape, creating ponds and channels that teemed with fish and waterfowl."
@@ -183,16 +189,16 @@ wotd_flora_and_fauna.12.desc: "While navigating the waters near [ROOT.GetExplora
 
  # Red Panda 
  wotd_flora_and_fauna.27.title: "A Red Good Luck Charm"
- wotd_flora_and_fauna.27.desc: "Deep within the misty bamboo forests of [ROOT.GetExploration.GetLocation.GetName], [explorer.GetName] watches as a 'Fire Fox' parts the folliage in front of him, the creature revealing itself. \n\nThe significance of this beast becomes clear in the valley below. Drums beat for a local wedding where the bridegroom clasps a cured red panda hide to his chest as a sacred talisman. Yet the scene holds a strange juxtaposition. A long-standing custom we are told, with diplomats standing among the guests, awkwardly adjusting their own fur headdresses in an attempt to mimic these southern customs.."
+ wotd_flora_and_fauna.27.desc: "Deep within the misty bamboo forests of [ROOT.GetExploration.GetLocation.GetName], [explorer.GetName] watches as a 'Fire Fox' parts the foliage in front of him, the creature revealing itself. \n\nThe significance of this beast becomes clear in the valley below. Drums beat for a local wedding where the bridegroom clasps a cured red panda hide to his chest as a sacred talisman. Yet the scene holds a strange juxtaposition. A long-standing custom we are told, with diplomats standing among the guests, awkwardly adjusting their own fur headdresses in an attempt to mimic these southern customs."
  wotd_flora_and_fauna.27.a: "Such a vivid culture."
  wotd_flora_and_fauna.27.b: "Spectate the Wedding."
  wotd_attended_red_panda_wedding: "Attended Red Panda Wedding"
- wotd_attended_red_panda_wedding_desc: "[discovery_country.GetName]'s explorer attended a local wedding, where the red panda is revered as a symbol of good luck and prosperity."
+ wotd_attended_red_panda_wedding_desc: "An explorer attended a local wedding where the red panda is revered as a symbol of good luck and prosperity."
 
  
  wotd_flora_and_fauna.28.title: "Rampant Mandrill Horde"
  #wotd_flora_and_fauna.28.desc: "Marching further into the [ROOT.GetExploration.GetLocation.GetName], the sight of thousands of advancing monkeys approaching the outskirts of a small thatch village comes into the view of [explorer.GetName] and [explorer.GetHisHer] crew. \n\nKeeping their distance, the crew observes that the forward lines of these monkeys are attacking a group of local villagers. Hours later, with the horde finally gone, the crew approaches the villagers and surveys the rows of crops ripped up and destroyed in the assault of these so-called #Italic Mandrills'#!. \n\nWith groups of roaming animals this large, and hostile to agricultural development, it will be difficult to do anything against these beasts if we ever think about settling a colony here."
- wotd_flora_and_fauna.28.desc: "Marching further into the [ROOT.GetExploration.GetLocation.GetName], the expedition halts as thousands of advancing primates descend upon a small thatch village in a living, shrieking tide. We watched from a distance as the horde laid waste to the settlement, their cacophony drowning out the cries of the fleeing locals.\n\nHours later, with the horde vanished, we surveyed the rows of crops - ripped up, crushed, and entirely consumed by the #Italic Mandrills#!.\n\n[explorer.GetFirstNameWithNoTooltip] kicks at a shredded stalk, staring at the trail of destruction leading back into the canopy. 'Well,' [explorer.GetHeShe] mutters. 'If we intend to cultivate this land, I suggest we find a crop that doesn''t look quite so appetizing to an army of apes.'"
+ wotd_flora_and_fauna.28.desc: "Marching further into [ROOT.GetExploration.GetLocation.GetName], the expedition halts as thousands of advancing primates descend upon a small thatch village in a living, shrieking tide. We watched from a distance as the horde laid waste to the settlement, their cacophony drowning out the cries of the fleeing locals.\n\nHours later, with the horde vanished, we surveyed the rows of crops - ripped up, crushed, and entirely consumed by the #Italic Mandrills#!.\n\n[explorer.GetFirstNameWithNoTooltip] kicks at a shredded stalk, staring at the trail of destruction leading back into the canopy. 'Well,' [explorer.GetHeShe] mutters. 'If we intend to cultivate this land, I suggest we find a crop that doesn't look quite so appetizing to an army of apes.'"
  wotd_flora_and_fauna.28.a: "Avoid these lands for now."
  #wotd_flora_and_fauna.28.b: "Option B"
 
@@ -230,7 +236,7 @@ wotd_flora_and_fauna.12.desc: "While navigating the waters near [ROOT.GetExplora
 # NOTES: intestines and gut linings made waterproof parkas. Chukchi version of the widespread myth of the Raven, in which Raven recovers the sun and the moon from an evil spirit by seducing his daughter, the angry father throws the daughter from a high cliff and, as she drops into the water, she turns into a walrus – possibly the original walrus. Event about disinheriting a female heir or divorcing a wife (if ruler is male) The distinctive 12th century Lewis Chessmen from northern Europe are carved from walrus ivory. (And while we’ve known about Walruses for a while, they … etc) 
 
  wotd_flora_and_fauna.31.title: "Myth of the Raven"
- wotd_flora_and_fauna.31.desc: "In chess as in life, any decision must be premeditated – otherwise fortune evaporates before one's eyes. For centuries our artisans have carved the finest walrus ivory into pieces that outlast the players; the Lewis Chessmen are not the least of them.\n\nThe ice fields around [ROOT.GetExploration.GetLocation.GetName] are thick with walrus. Their tusks remind us that whole dynasties have been carved, judged, and remembered in ivory.\n\nAmong the Chukchi, one telling of the Raven's myth speaks of a daughter cast from a cliff and transformed into the first walrus, a cruel sacrifice said to preserve the people. In that tale, the father saves his world by destroying his own line.\n\nNow the same logic is laid before me. My consort, [scope:walrus_consort.GetName], urges me to remove my daughter as heir and raise a son in her place. If I choose the myth's lesson, the girl must vanish so the succession survives."
+ wotd_flora_and_fauna.31.desc: "In chess as in life, any decision must be premeditated – otherwise fortune evaporates before one's eyes. For centuries our artisans have carved the finest walrus ivory into pieces that outlast the players; the Lewis Chessmen are not the least of them.\n\nThe ice fields around [ROOT.GetExploration.GetLocation.GetName] are thick with walrus. Their tusks remind us that whole dynasties have been carved, judged, and remembered in ivory.\n\nAmong the Chukchi, one telling of the Raven's myth speaks of a daughter cast from a cliff and transformed into the first walrus, a cruel sacrifice said to preserve the people. In that tale, the father saves his world by destroying his own line.\n\nNow the same logic is laid before me. My consort, [walrus_consort.GetName], urges me to remove my daughter as heir and raise a son in her place. If I choose the myth's lesson, the girl must vanish so the succession survives."
  wotd_flora_and_fauna.31.a: "Let the daughter vanish. Name the boy heir."
  wotd_flora_and_fauna.31.b: "No blood omen. Place the consort under guard."
 
@@ -241,9 +247,9 @@ wotd_flora_and_fauna.12.desc: "While navigating the waters near [ROOT.GetExplora
  wotd_flora_and_fauna.32.b: "Escort these \"missionaries\" back to Jerusalem."
 
  wotd_mocked_cameleopard: "Mocked Cameleopard Gift"
- wotd_mocked_cameleopard_desc: "[discovery_country.GetName] treated Ethiopia's cameleopard gift as a jest rather than a gesture of friendship."
+ wotd_mocked_cameleopard_desc: "Ethiopia's cameleopard gift was treated as a jest rather than a gesture of friendship."
  wotd_ethiopian_cameleopard_gift: "Cameleopard Diplomacy"
- wotd_ethiopian_cameleopard_gift_desc: "[discovery_country.GetName] received Ethiopia's cameleopard gift with dignity and pursued warmer ties with their Coptic brothers."
+ wotd_ethiopian_cameleopard_gift_desc: "Ethiopia's cameleopard gift was received with dignity to pursue warmer ties."
 
  # Event 52: Beluga Whale (mystery opener)
  wotd_flora_and_fauna.52.title: "A Cry Overboard?"
@@ -282,7 +288,7 @@ wotd_flora_and_fauna.12.desc: "While navigating the waters near [ROOT.GetExplora
 
  # Event 38: Kinkajou
  wotd_flora_and_fauna.38.title: "Freakish Kinkajou"
- wotd_flora_and_fauna.38.desc: "[explorer.GetName]'s camp in the American jungle has been haunted by screams at night – not men, but something shrill and woman-like that sets the sentries' hair on end. On the third evening a soldier catches the thief in the larder: a golden-furred creature with a lion's face, rotating its feet to flee backwards as fast as it came, honey smeared across its muzzle.\n\nThe guides call it kinkajou, or 'crying woman,' for its shrieks. It raids beehives with a long tongue, lashes out when cornered, and otherwise makes a charming pet. Back at court, officers murmuring over the report have begun comparing its temper to certain colonial governors who serve at a generous distance from home."
+ wotd_flora_and_fauna.38.desc: "Our colonial camps in the American jungle have been haunted by screams at night – not men, but something shrill and woman-like that sets the sentries' hair on end. On the third evening a soldier catches the thief in the larder: a golden-furred creature with a lion's face, rotating its feet to flee backwards as fast as it came, honey smeared across its muzzle.\n\nThe guides call it kinkajou, or 'crying woman,' for its shrieks. It raids beehives with a long tongue, lashes out when cornered, and otherwise makes a charming pet. Back at court, officers murmuring over the report have begun comparing its temper to certain colonial governors who serve at a generous distance from home."
  wotd_flora_and_fauna.38.a: "Reminds me of a certain Brazilian viceroy..."
  wotd_flora_and_fauna.38.b: "Reminds me of a certain Andean viceroy..."
  wotd_flora_and_fauna.38.c: "Reminds me of a certain Colombian viceroy..."
@@ -298,7 +304,7 @@ wotd_flora_and_fauna.12.desc: "While navigating the waters near [ROOT.GetExplora
 
  # Event 40: Falkland Wolf
  wotd_flora_and_fauna.40.title: "A Passage on the Falkland Wolf"
- wotd_flora_and_fauna.40.desc: "On the shore of the [ROOT.GetExploration.GetLocation.GetName]s, [explorer.GetName] records a remarkable find: the only native quadruped on these isolated islands, a large wolf-like fox found nowhere on the mainland. Sealers and travelers call it the warrah, the 'foolish dog of the south,' for its utter lack of fear.\n\n #italic 'These wolves are well known for their tameness and curiosity; sailors who ran into the water to avoid them mistook it for fierceness. They have been observed to enter a tent and pull meat from beneath the head of a sleeping seaman. The gauchos kill them in the evening by holding out meat in one hand and a knife in the other.' #!\n\nThis trust will inevitably be their ruin. Within a few decades of regular human settlement, this curious creature will in all probability be wiped from the earth."
+ wotd_flora_and_fauna.40.desc: "On the shores of [ROOT.GetExploration.GetLocation.GetName], [explorer.GetName] records a remarkable find: the only native quadruped on these isolated islands, a large wolf-like fox found nowhere on the mainland. Sealers and travelers call it the warrah, the 'foolish dog of the south,' for its utter lack of fear.\n\n #italic 'These wolves are well known for their tameness and curiosity; sailors who ran into the water to avoid them mistook it for fierceness. They have been observed to enter a tent and pull meat from beneath the head of a sleeping seaman. The gauchos kill them in the evening by holding out meat in one hand and a knife in the other.' #!\n\nThis trust will inevitably be their ruin. Within a few decades of regular human settlement, this curious creature will in all probability be wiped from the earth."
  wotd_flora_and_fauna.40.a: "Good riddance."
  wotd_flora_and_fauna.40.b: "Stop the slaughter. Perhaps it can be trained."
 
@@ -354,7 +360,7 @@ wotd_flora_and_fauna.12.desc: "While navigating the waters near [ROOT.GetExplora
 
  # Event 48: Timber Rattlesnake
  wotd_flora_and_fauna.48.title: "Trodden Rattlesnake"
- wotd_flora_and_fauna.48.desc: "[explorer.GetName] forwards a letter from the colonies that has set every coffee-house talking. The rattlesnake, the correspondent writes, 'excels in brightness of eye any other animal, and has no eyelids – she may therefore be esteemed an emblem of vigilance. She never begins an attack, nor when once engaged ever surrenders: an emblem of magnanimity and true courage. Conscious of this, she never wounds till she has given notice, even to her enemy, and cautioned him against the danger of treading on her.'\n\n'Was I wrong,' he asks, 'in thinking this a strong picture of the temper and conduct of America?' The phrase catches: Don't tread on me."
+ wotd_flora_and_fauna.48.desc: "A letter arrives from the American colonies that has set every coffee-house talking. The rattlesnake, the correspondent writes, 'excels in brightness of eye any other animal, and has no eyelids – she may therefore be esteemed an emblem of vigilance. She never begins an attack, nor when once engaged ever surrenders: an emblem of magnanimity and true courage. Conscious of this, she never wounds till she has given notice, even to her enemy, and cautioned him against the danger of treading on her.'\n\n'Was I wrong,' he asks, 'in thinking this a strong picture of the temper and conduct of America?' The phrase catches: Don't tread on me."
  wotd_flora_and_fauna.48.a: "Don't tread on me!"
  wotd_flora_and_fauna.48.b: "A snake is a snake. Order the colonies to stand down."
 
@@ -379,7 +385,7 @@ wotd_flora_and_fauna.12.desc: "While navigating the waters near [ROOT.GetExplora
  wotd_flora_and_fauna.51.c: "Hold your harpoons. Let them breed in peace."
 
  wotd_origami_cranes_gift: "Thousand Cranes"
- wotd_origami_cranes_gift_desc: "[discovery_country.GetName] sent a gift of folded cranes in honour of peace and longevity."
+ wotd_origami_cranes_gift_desc: "A gift of a thousand folded cranes was sent in honour of peace and longevity."
 
  STATIC_MODIFIER_NAME_wotd_monarch_toxin_modifier: "Monarch's Toxin"
  STATIC_MODIFIER_DESC_wotd_monarch_toxin_modifier: "Cardiac glycosides drawn from monarch butterflies aid our spy-craft."
