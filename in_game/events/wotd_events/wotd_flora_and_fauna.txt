@@ -1193,6 +1193,7 @@ wotd_flora_and_fauna.22 = {
 			is_alive = yes
 		}
 		current_date < 1450.1.1
+		owner = { NOT = { has_variable = wotd_discovered_moa } }
 		location = {
 			region = region:new_zealand_region
 		}
@@ -1725,7 +1726,7 @@ wotd_flora_and_fauna.29 = {
 			area:lesser_sunda_area = {
 				random_province_in_area = {
 					limit = {
-						has_owner = yes
+						exists = owner
 						owner != scope:discovery_country
 					}
 					owner = {
